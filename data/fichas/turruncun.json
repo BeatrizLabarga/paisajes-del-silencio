@@ -85,29 +85,121 @@
     ]
   },
   "cronologia": [
-    { "anio": "1509", "texto": "Turruncún figura entre las aldeas de la tierra de Arnedo, villa de señorío de los Velasco.", "fuente": "Goicolea Julián (2007)", "estado": "confirmado" },
-    { "anio": "1533", "texto": "Tres vecinos de Turruncún forman parte de la representación de las aldeas en el concejo de Arnedo.", "fuente": "Goicolea Julián (2007)", "estado": "confirmado" },
-    { "anio": "S. XVI", "texto": "A mediados de siglo, el libro de visita del licenciado Martín Gil le atribuye 35 vecinos.", "fuente": "Goicolea Julián (2007)", "estado": "confirmado" },
-    { "anio": "1877–1910", "texto": "El municipio supera los 300 habitantes de derecho (337 en 1877; 324 en 1910).", "fuente": "INE, censos históricos", "estado": "confirmado" },
-    { "anio": "1929", "texto": "El 18 de febrero un terremoto con epicentro en la zona daña edificios del pueblo y la iglesia.", "fuente": "Prensa local · catálogo sísmico del IGN, por consultar", "estado": "por-verificar" },
-    { "anio": "1965", "texto": "Se inauguran las escuelas, último edificio levantado en el pueblo; funcionan pocos años.", "fuente": "Wikipedia · Pueblos del Olvido", "estado": "por-verificar" },
-    { "anio": "1970", "texto": "Último censo como municipio: 38 habitantes de derecho.", "fuente": "INE, censos históricos", "estado": "confirmado" },
-    { "anio": "1975", "texto": "El Decreto 1423/1975, de 30 de mayo, aprueba su incorporación voluntaria a Arnedo.", "fuente": "BOE, 28-06-1975 · PARES (da 28-08-1975, por aclarar)", "estado": "confirmado" }
+    {
+      "anio": "1509",
+      "texto": "Turruncún figura entre las aldeas de la tierra de Arnedo, villa de señorío de los Velasco.",
+      "fuente": "Goicolea Julián (2007)",
+      "estado": "confirmado"
+    },
+    {
+      "anio": "1533",
+      "texto": "Tres vecinos de Turruncún forman parte de la representación de las aldeas en el concejo de Arnedo.",
+      "fuente": "Goicolea Julián (2007)",
+      "estado": "confirmado"
+    },
+    {
+      "anio": "S. XVI",
+      "texto": "A mediados de siglo, el libro de visita del licenciado Martín Gil le atribuye 35 vecinos.",
+      "fuente": "Goicolea Julián (2007)",
+      "estado": "confirmado"
+    },
+    {
+      "anio": "1877–1910",
+      "texto": "El municipio supera los 300 habitantes de derecho (337 en 1877; 324 en 1910).",
+      "fuente": "INE, censos históricos",
+      "estado": "confirmado"
+    },
+    {
+      "anio": "1929",
+      "texto": "El 18 de febrero un terremoto con epicentro en la zona daña edificios del pueblo y la iglesia.",
+      "fuente": "Prensa local · catálogo sísmico del IGN, por consultar",
+      "estado": "por-verificar"
+    },
+    {
+      "anio": "1965",
+      "texto": "Se inauguran las escuelas, último edificio levantado en el pueblo; funcionan pocos años.",
+      "fuente": "Wikipedia · Pueblos del Olvido",
+      "estado": "por-verificar"
+    },
+    {
+      "anio": "1970",
+      "texto": "Último censo como municipio: 38 habitantes de derecho.",
+      "fuente": "INE, censos históricos",
+      "estado": "confirmado"
+    },
+    {
+      "anio": "1975",
+      "texto": "El Decreto 1423/1975, de 30 de mayo, aprueba su incorporación voluntaria a Arnedo.",
+      "fuente": "BOE, 28-06-1975 · PARES (da 28-08-1975, por aclarar)",
+      "estado": "confirmado"
+    }
   ],
   "fotos": [
-    { "cat": "IMG_9685", "titulo": "Fotografía vertical del núcleo", "pie": "Turruncún (antiguo municipio, hoy Arnedo · La Rioja). Pie ampliado pendiente de redactar." },
-    { "cat": "IMG_9731", "titulo": "Vano abierto hacia la vegetación exterior", "pie": "Turruncún (antiguo municipio, hoy Arnedo · La Rioja). Pie ampliado pendiente de redactar." },
-    { "cat": "IMG_9747", "titulo": "Fotografía vertical del núcleo", "pie": "Turruncún (antiguo municipio, hoy Arnedo · La Rioja). Pie ampliado pendiente de redactar." },
-    { "cat": "IMG_9713", "titulo": "Torre y frente de la iglesia", "pie": "Turruncún. Pie ampliado pendiente de redactar." },
-    { "cat": "IMG_9751", "titulo": "Camino hacia la torre", "pie": "Turruncún. Pie ampliado pendiente de redactar." },
-    { "cat": "IMG20261107115224", "titulo": "Bóveda", "pie": "Turruncún. Pie ampliado pendiente de redactar." },
-    { "cat": "IMG20261107115115", "titulo": "Interior", "pie": "Turruncún. Pie ampliado pendiente de redactar." },
-    { "cat": "IMG20261107115344", "titulo": "Interior con vegetación", "pie": "Turruncún. Pie ampliado pendiente de redactar." },
-    { "cat": "IMG_9726", "titulo": "Estructura interior", "pie": "Turruncún. Pie ampliado pendiente de redactar." },
-    { "cat": "IMG20261107115350", "titulo": "Detalle de muro y hueco", "pie": "Turruncún. Pie ampliado pendiente de redactar." },
-    { "cat": "IMG_9753", "titulo": "Muro cubierto de vegetación", "pie": "Turruncún. Pie ampliado pendiente de redactar." },
-    { "cat": "IMG20261107114441", "titulo": "Caserío en ruinas", "pie": "Turruncún. Pie ampliado pendiente de redactar." },
-    { "cat": "IMG20261107114447", "titulo": "Caserío en ruinas", "pie": "Turruncún. Pie ampliado pendiente de redactar." }
+    {
+      "cat": "IMG_9685",
+      "titulo": "Fotografía vertical del núcleo",
+      "pie": "Turruncún (antiguo municipio, hoy Arnedo · La Rioja). Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG_9731",
+      "titulo": "Vano abierto hacia la vegetación exterior",
+      "pie": "Turruncún (antiguo municipio, hoy Arnedo · La Rioja). Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG_9747",
+      "titulo": "Fotografía vertical del núcleo",
+      "pie": "Turruncún (antiguo municipio, hoy Arnedo · La Rioja). Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG_9713",
+      "titulo": "Torre y frente de la iglesia",
+      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG_9751",
+      "titulo": "Camino hacia la torre",
+      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG20261107115224",
+      "titulo": "Bóveda",
+      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG20261107115115",
+      "titulo": "Interior",
+      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG20261107115344",
+      "titulo": "Interior con vegetación",
+      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG_9726",
+      "titulo": "Estructura interior",
+      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG20261107115350",
+      "titulo": "Detalle de muro y hueco",
+      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG_9753",
+      "titulo": "Muro cubierto de vegetación",
+      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG20261107114441",
+      "titulo": "Caserío en ruinas",
+      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG20261107114447",
+      "titulo": "Caserío en ruinas",
+      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+    }
   ],
   "documento": {
     "imagen": "img/archivo/patac-1923-cortes-geologicos",
@@ -126,12 +218,30 @@
   },
   "demografia": {
     "serie": [
-      { "anio": 1877, "hab": 337 },
-      { "anio": 1910, "hab": 324 },
-      { "anio": 1930, "hab": 218 },
-      { "anio": 1950, "hab": 137 },
-      { "anio": 1960, "hab": 119 },
-      { "anio": 1970, "hab": 38 }
+      {
+        "anio": 1877,
+        "hab": 337
+      },
+      {
+        "anio": 1910,
+        "hab": 324
+      },
+      {
+        "anio": 1930,
+        "hab": 218
+      },
+      {
+        "anio": 1950,
+        "hab": 137
+      },
+      {
+        "anio": 1960,
+        "hab": 119
+      },
+      {
+        "anio": 1970,
+        "hab": 38
+      }
     ],
     "nota": "Población de derecho del antiguo municipio (INE, censos históricos). Turruncún desaparece como municipio entre los censos de 1970 y 1981 al integrarse en Arnedo. Barras a la misma escala que en la ficha de Luezas."
   },
@@ -148,5 +258,24 @@
     "escala": "Las cifras corresponden al antiguo municipio de Turruncún y a los años indicados. No equivalen a la población actual del núcleo.",
     "revision": "05/12/2026 · Fotografías: B. Labarga Fernández, archivo propio. Vista de 2005: Pigmentoazul, Wikimedia Commons, CC BY-SA 4.0. Documento: I. Patac, 1923 (RUO)."
   },
-  "navegacion": { "etiqueta": "Siguiente núcleo", "nombre": "Luezas →", "url": "/luezas.html" }
+  "navegacion": {
+    "etiqueta": "Siguiente núcleo",
+    "nombre": "Luezas →",
+    "url": "/luezas.html"
+  },
+  "enlacesFuentes": {
+    "Goicolea Julián (2007)": "https://doi.org/10.12795/hid.2007.i34.06",
+    "INE, censos históricos": "https://www.ine.es/intercensal/",
+    "BOE, 28-06-1975": "https://boe.es/boe/dias/1975/06/28/pdfs/A14124-14125.pdf",
+    "BOE (Decreto 1423/1975)": "https://boe.es/boe/dias/1975/06/28/pdfs/A14124-14125.pdf",
+    "Hispania Nostra, Lista Roja del Patrimonio": "https://listaroja.hispanianostra.org/",
+    "Hispania Nostra, Lista Roja": "https://listaroja.hispanianostra.org/",
+    "Pueblos del Olvido (2020)": "https://pueblosdelolvido.es/turruncun-la-rioja/",
+    "Pueblos del Olvido": "https://pueblosdelolvido.es/turruncun-la-rioja/",
+    "Noticias de Navarra (2024)": "https://www.noticiasdenavarra.com/viajes/2024/11/10/pueblo-dio-nombre-piedra-visitar-otono-8913113.html",
+    "Wikipedia": "https://es.wikipedia.org/wiki/Turrunc%C3%BAn",
+    "catálogo sísmico del IGN": "https://www.ign.es/web/ign/portal/sis-catalogo-terremotos",
+    "RUO, Universidad de Oviedo": "http://hdl.handle.net/10651/47995",
+    "hdl.handle.net/10651/47995": "http://hdl.handle.net/10651/47995"
+  }
 }

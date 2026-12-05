@@ -35,6 +35,7 @@
   }
 
   function montar(d) {
+    const F = function (t) { return enlazarFuentes(t, d.enlacesFuentes); };
     document.title = d.nombre + " · Paisajes del Silencio";
     const h = [];
 
@@ -65,10 +66,10 @@
     h.push('<section class="seccion" aria-labelledby="s-historia"><div class="contenedor"><div class="row g-5">' +
       '<div class="col-lg-7 texto-lectura"><h2 id="s-historia" class="titular titular-m">01 / Historia y evolución</h2>' +
       d.historia.parrafos.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") +
-      '<p class="fuentes">Fuentes: ' + esc(d.historia.fuentes) + "</p></div>" +
+      '<p class="fuentes">Fuentes: ' + F(d.historia.fuentes) + "</p></div>" +
       '<div class="col-lg-4 offset-lg-1"><aside class="bloque-patrimonio" aria-labelledby="s-patrimonio"><p id="s-patrimonio" class="etiqueta">02 / Patrimonio</p>' +
       d.patrimonio.bloques.map(function (b) { return "<h3>" + esc(b.titulo) + "</h3><p>" + esc(b.texto) + "</p>"; }).join("") +
-      '<p class="fuentes">Fuente: ' + esc(d.patrimonio.fuentes) + "</p></aside></div></div></div></section>");
+      '<p class="fuentes">Fuente: ' + F(d.patrimonio.fuentes) + "</p></aside></div></div></div></section>");
 
     // Origen del nombre
     h.push('<section class="seccion" aria-labelledby="s-nombre"><div class="contenedor"><div class="filete"></div>' +
@@ -86,7 +87,7 @@
         }
         return '<div class="col-lg-6 columna-nombre">' + dest +
           '<h3 class="etiqueta">' + esc(c.etiqueta) + "</h3><p>" + esc(c.texto) + "</p>" +
-          etiquetaEstado(c.estado) + '<p class="fuentes">Fuentes: ' + esc(c.fuentes) + "</p></div>";
+          etiquetaEstado(c.estado) + '<p class="fuentes">Fuentes: ' + F(c.fuentes) + "</p></div>";
       }).join("") + "</div></div></section>");
 
     // Cronología
@@ -95,7 +96,7 @@
       '<p class="subtitulo-seccion">Hitos documentados · cada dato lleva su fuente y su estado de verificación</p>' +
       '<ol class="cronologia">' + d.cronologia.map(function (c) {
         return '<li class="hito ' + esc(c.estado) + '"><span class="anio">' + esc(c.anio) + "</span><p>" + esc(c.texto) + "</p>" +
-          '<p class="fuentes">' + esc(c.fuente) + "</p>" + etiquetaEstado(c.estado) + "</li>";
+          '<p class="fuentes">' + F(c.fuente) + "</p>" + etiquetaEstado(c.estado) + "</li>";
       }).join("") + "</ol></div></section>");
 
     // Archivo fotográfico vertical
@@ -120,7 +121,7 @@
       '<figure class="col-lg-7 m-0"><div class="documento-img">' + img(doc.imagen, doc.alt, "(min-width: 992px) 760px, 100vw", ' loading="lazy"') + "</div>" +
       pie(doc.pieTitulo, doc.pieMeta, doc.url) + "</figure>" +
       '<div class="col-lg-5"><p class="etiqueta">' + esc(doc.etiqueta) + '</p><h2 id="s-doc" class="titular titular-m">' + esc(doc.encabezado) + "</h2>" +
-      "<p>" + esc(doc.texto) + '</p><p class="fuentes">' + esc(doc.fuentes) + "</p></div></div></div></section>");
+      "<p>" + esc(doc.texto) + '</p><p class="fuentes">' + F(doc.fuentes) + "</p></div></div></div></section>");
 
     // Territorio y demografía
     const max = 340;
@@ -140,14 +141,14 @@
     h.push("</div></section>");
 
     // Llamada a aportar
-    h.push('<section class="seccion pb-5"><div class="contenedor"><div class="llamada-aportar">' +
+    h.push('<section class="seccion pb-5"><div class="contenedor"><div class="llamada-aportar tarjeta-clicable">' +
       '<p><strong>¿Tienes fotografías, documentos o recuerdos de ' + esc(d.nombre) + "?</strong> Ayúdanos a completar esta ficha. Todas las aportaciones se comprueban antes de publicarse.</p>" +
-      '<a class="boton" href="/aportar/pueblo-con-ficha.html?pueblo=' + encodeURIComponent(d.nombre) + '">Aportar a esta ficha →</a></div></div></section>');
+      '<a class="boton enlace-principal" href="/aportar/pueblo-con-ficha.html?pueblo=' + encodeURIComponent(d.nombre) + '">Aportar a esta ficha →</a></div></div></section>');
 
     // Nota metodológica + navegación
     h.push('<section class="seccion pb-0" aria-labelledby="s-nota"><div class="contenedor"><div class="nota-metodologica">' +
       '<h2 id="s-nota" class="titular">07 / Nota metodológica</h2><div class="row g-4">' +
-      '<div class="col-md-6 col-lg-3"><h3>Fuentes</h3><p>' + esc(d.nota.fuentes) + "</p></div>" +
+      '<div class="col-md-6 col-lg-3"><h3>Fuentes</h3><p>' + F(d.nota.fuentes) + "</p></div>" +
       '<div class="col-md-6 col-lg-3"><h3>Escala de los datos</h3><p>' + esc(d.nota.escala) + "</p></div>" +
       '<div class="col-md-6 col-lg-3"><h3>Estado de verificación</h3><div class="d-flex flex-column gap-2">' +
       etiquetaEstado("confirmado") + etiquetaEstado("por-verificar") + etiquetaEstado("relato") + "</div></div>" +

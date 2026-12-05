@@ -140,17 +140,17 @@ APORTAR = """  <main id="contenido">
     </header>
     <div class="contenedor">
       <div class="row g-4 mb-5">
-        <div class="col-md-6"><article class="opcion-aportar">
+        <div class="col-md-6"><article class="opcion-aportar tarjeta-clicable">
           <p class="etiqueta">01 / Un pueblo nuevo</p>
           <h2 class="titular">Quiero aportar un pueblo abandonado</h2>
           <p>¿Conoces un núcleo despoblado de La Rioja que no tiene ficha? Indícanos dónde está y comparte lo que sepas: su historia, cuándo se dejó de habitar, fotografías o documentos.</p>
-          <a class="boton" href="/aportar/pueblo-nuevo.html">Empezar →</a>
+          <a class="boton enlace-principal" href="/aportar/pueblo-nuevo.html">Empezar →</a>
         </article></div>
-        <div class="col-md-6"><article class="opcion-aportar">
+        <div class="col-md-6"><article class="opcion-aportar tarjeta-clicable">
           <p class="etiqueta">02 / Un pueblo con ficha</p>
           <h2 class="titular">Quiero aportar información a un pueblo con ficha</h2>
           <p>Fotografías, documentos, recuerdos o correcciones sobre Turruncún o Luezas. Todo suma para completar su historia.</p>
-          <a class="boton" href="/aportar/pueblo-con-ficha.html">Elegir pueblo →</a>
+          <a class="boton enlace-principal" href="/aportar/pueblo-con-ficha.html">Elegir pueblo →</a>
         </article></div>
       </div>
       <h2 class="etiqueta mt-5 mb-4" style="color:var(--tinta)">Cómo tratamos tu aportación</h2>
@@ -322,7 +322,7 @@ PROYECTO = """  <main id="contenido">
         <div class="col-lg-4 offset-lg-1">
           <figure class="m-0"><img src="/img/archivo/luezas-2005-vista-800.webp" alt="Vista de Luezas de Cameros en 2005." loading="lazy">
             <figcaption class="pie-foto"><p class="meta">Luezas, 2005 · Luezas, Wikimedia Commons · CC BY-SA 4.0</p></figcaption></figure>
-          <div class="llamada-aportar mt-4"><p>¿Conoces alguno de estos lugares?</p><a class="boton" href="/aportar/">Aportar →</a></div>
+          <div class="llamada-aportar tarjeta-clicable mt-4"><p>¿Conoces alguno de estos lugares?</p><a class="boton enlace-principal" href="/aportar/">Aportar →</a></div>
         </div>
       </div>
     </div>
@@ -381,12 +381,12 @@ PRIVACIDAD = """  <main id="contenido" class="contenedor">
     <header class="cabecera-pagina"><h1 class="titular titular-l">Política de privacidad</h1>
       <p class="bajada">Cómo se tratan los datos que envías en los formularios de aportación.</p></header>
     <div class="texto-lectura">
-      <h2 class="titular titular-s mt-4">Responsable</h2><p>Beatriz Labarga Fernández, autora del proyecto académico Paisajes del Silencio. Contacto: <strong>[correo de contacto]</strong>.</p>
+      <h2 class="titular titular-s mt-4">Responsable</h2><p>Beatriz Labarga Fernández, autora del proyecto académico Paisajes del Silencio. Contacto: <a href="mailto:info@paisajesdelsilencio.com">info@paisajesdelsilencio.com</a>.</p>
       <h2 class="titular titular-s mt-4">Qué datos y para qué</h2><p>Nombre, correo electrónico y el contenido de la aportación (textos, imágenes y documentos). Se usan solo para revisar la aportación, contactar contigo si hace falta aclarar algo y, si se publica, mencionar tu nombre en los créditos cuando lo hayas autorizado.</p>
       <h2 class="titular titular-s mt-4">Base legal</h2><p>Tu consentimiento, que das al marcar la casilla del formulario. Puedes retirarlo en cualquier momento.</p>
       <h2 class="titular titular-s mt-4">Dónde se guardan</h2><p>Los envíos se almacenan en el servicio de formularios de Netlify, el proveedor de alojamiento de la web. No se ceden a terceros ni se usan con fines comerciales.</p>
       <h2 class="titular titular-s mt-4">Cuánto tiempo</h2><p>Mientras dure el proyecto académico o hasta que pidas su supresión.</p>
-      <h2 class="titular titular-s mt-4">Tus derechos</h2><p>Puedes pedir el acceso, la rectificación o la supresión de tus datos escribiendo al correo de contacto. También puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
+      <h2 class="titular titular-s mt-4">Tus derechos</h2><p>Puedes pedir el acceso, la rectificación o la supresión de tus datos escribiendo a <a href="mailto:info@paisajesdelsilencio.com">info@paisajesdelsilencio.com</a>. También puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
     </div>
   </main>"""
 

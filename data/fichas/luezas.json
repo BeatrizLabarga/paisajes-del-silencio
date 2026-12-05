@@ -93,28 +93,116 @@
     ]
   },
   "cronologia": [
-    { "anio": "1045", "texto": "Primer documento conservado que menciona Luezas, en el reinado de Sancho Garcés III.", "fuente": "Calvo Torre (2019)", "estado": "confirmado" },
-    { "anio": "1121", "texto": "Doña Mencía Ximénez dona Luezas al monasterio de San Prudencio de Monte Laturce.", "fuente": "Ayto. de Soto en Cameros · Calvo Torre (2019)", "estado": "confirmado" },
-    { "anio": "1565–1610", "texto": "Se levanta la iglesia de la Asunción en su forma actual; la torre se completa hacia 1610.", "fuente": "Celorrio Lázaro (2024) · Hispania Nostra", "estado": "confirmado" },
-    { "anio": "1842", "texto": "Primer dato de la serie del INE: 220 habitantes. Madoz le atribuye 30 casas, ayuntamiento y escuela con 18 alumnos.", "fuente": "INE, censos históricos · Madoz (dato de escuela y casas por contrastar en el original)", "estado": "confirmado" },
-    { "anio": "1984", "texto": "El 20 de diciembre se constituye en Logroño la actual Asociación de Amigos de Luezas de Cameros.", "fuente": "luezas.es, «Asociación»", "estado": "confirmado" },
-    { "anio": "1992", "texto": "La asociación recupera las danzas tradicionales, que no se bailaban desde 1958.", "fuente": "Día del Camero Viejo (2019) · Wikipedia", "estado": "por-verificar" },
-    { "anio": "2010", "texto": "El 18 de enero la iglesia entra en la Lista Roja del Patrimonio de Hispania Nostra.", "fuente": "Hispania Nostra, Lista Roja", "estado": "confirmado" },
-    { "anio": "2026", "texto": "El 16 de mayo reabre la iglesia tras la segunda fase de obras; pasa a la Lista Verde.", "fuente": "Hispania Nostra · Nuevecuatrouno (2026)", "estado": "confirmado" }
+    {
+      "anio": "1045",
+      "texto": "Primer documento conservado que menciona Luezas, en el reinado de Sancho Garcés III.",
+      "fuente": "Calvo Torre (2019)",
+      "estado": "confirmado"
+    },
+    {
+      "anio": "1121",
+      "texto": "Doña Mencía Ximénez dona Luezas al monasterio de San Prudencio de Monte Laturce.",
+      "fuente": "Ayto. de Soto en Cameros · Calvo Torre (2019)",
+      "estado": "confirmado"
+    },
+    {
+      "anio": "1565–1610",
+      "texto": "Se levanta la iglesia de la Asunción en su forma actual; la torre se completa hacia 1610.",
+      "fuente": "Celorrio Lázaro (2024) · Hispania Nostra",
+      "estado": "confirmado"
+    },
+    {
+      "anio": "1842",
+      "texto": "Primer dato de la serie del INE: 220 habitantes. Madoz le atribuye 30 casas, ayuntamiento y escuela con 18 alumnos.",
+      "fuente": "INE, censos históricos · Madoz (dato de escuela y casas por contrastar en el original)",
+      "estado": "confirmado"
+    },
+    {
+      "anio": "1984",
+      "texto": "El 20 de diciembre se constituye en Logroño la actual Asociación de Amigos de Luezas de Cameros.",
+      "fuente": "luezas.es, «Asociación»",
+      "estado": "confirmado"
+    },
+    {
+      "anio": "1992",
+      "texto": "La asociación recupera las danzas tradicionales, que no se bailaban desde 1958.",
+      "fuente": "Día del Camero Viejo (2019) · Wikipedia",
+      "estado": "por-verificar"
+    },
+    {
+      "anio": "2010",
+      "texto": "El 18 de enero la iglesia entra en la Lista Roja del Patrimonio de Hispania Nostra.",
+      "fuente": "Hispania Nostra, Lista Roja",
+      "estado": "confirmado"
+    },
+    {
+      "anio": "2026",
+      "texto": "El 16 de mayo reabre la iglesia tras la segunda fase de obras; pasa a la Lista Verde.",
+      "fuente": "Hispania Nostra · Nuevecuatrouno (2026)",
+      "estado": "confirmado"
+    }
   ],
   "fotos": [
-    { "cat": "IMG_9765", "titulo": "Muro de piedra y vegetación", "pie": "Luezas (Soto en Cameros, La Rioja). Pie ampliado pendiente de redactar." },
-    { "cat": "IMG_9791", "titulo": "Escalinata de piedra", "pie": "Luezas (Soto en Cameros, La Rioja). Pie ampliado pendiente de redactar." },
-    { "cat": "IMG_9780", "titulo": "Vivienda de piedra", "pie": "Luezas (Soto en Cameros, La Rioja). Pie ampliado pendiente de redactar." },
-    { "cat": "IMG_9769", "titulo": "Arquitectura de piedra", "pie": "Luezas. Pie ampliado pendiente de redactar." },
-    { "cat": "IMG_9770", "titulo": "Vivienda y muro tradicional", "pie": "Luezas. Pie ampliado pendiente de redactar." },
-    { "cat": "IMG_9772", "titulo": "Camino entre casas", "pie": "Luezas. Pie ampliado pendiente de redactar." },
-    { "cat": "IMG_9767", "titulo": "Camino del núcleo", "pie": "Luezas. Pie ampliado pendiente de redactar." },
-    { "cat": "IMG_9773", "titulo": "Patio y ruinas", "pie": "Luezas. Pie ampliado pendiente de redactar." },
-    { "cat": "IMG_9762", "titulo": "Caserío", "pie": "Luezas. Pie ampliado pendiente de redactar." },
-    { "cat": "IMG_9768", "titulo": "Muro de piedra", "pie": "Luezas. Pie ampliado pendiente de redactar." },
-    { "cat": "IMG_9764", "titulo": "Vista del núcleo", "pie": "Luezas. Pie ampliado pendiente de redactar." },
-    { "cat": "IMG_9759", "titulo": "Vista del núcleo", "pie": "Luezas. Pie ampliado pendiente de redactar." }
+    {
+      "cat": "IMG_9765",
+      "titulo": "Muro de piedra y vegetación",
+      "pie": "Luezas (Soto en Cameros, La Rioja). Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG_9791",
+      "titulo": "Escalinata de piedra",
+      "pie": "Luezas (Soto en Cameros, La Rioja). Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG_9780",
+      "titulo": "Vivienda de piedra",
+      "pie": "Luezas (Soto en Cameros, La Rioja). Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG_9769",
+      "titulo": "Arquitectura de piedra",
+      "pie": "Luezas. Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG_9770",
+      "titulo": "Vivienda y muro tradicional",
+      "pie": "Luezas. Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG_9772",
+      "titulo": "Camino entre casas",
+      "pie": "Luezas. Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG_9767",
+      "titulo": "Camino del núcleo",
+      "pie": "Luezas. Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG_9773",
+      "titulo": "Patio y ruinas",
+      "pie": "Luezas. Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG_9762",
+      "titulo": "Caserío",
+      "pie": "Luezas. Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG_9768",
+      "titulo": "Muro de piedra",
+      "pie": "Luezas. Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG_9764",
+      "titulo": "Vista del núcleo",
+      "pie": "Luezas. Pie ampliado pendiente de redactar."
+    },
+    {
+      "cat": "IMG_9759",
+      "titulo": "Vista del núcleo",
+      "pie": "Luezas. Pie ampliado pendiente de redactar."
+    }
   ],
   "documento": {
     "imagen": "img/archivo/luezas-iglesia-lacalle",
@@ -134,12 +222,30 @@
   },
   "demografia": {
     "serie": [
-      { "anio": 1877, "hab": 184 },
-      { "anio": 1910, "hab": 121 },
-      { "anio": 1930, "hab": 130 },
-      { "anio": 1950, "hab": 101 },
-      { "anio": 1960, "hab": 96 },
-      { "anio": 1970, "hab": 7 }
+      {
+        "anio": 1877,
+        "hab": 184
+      },
+      {
+        "anio": 1910,
+        "hab": 121
+      },
+      {
+        "anio": 1930,
+        "hab": 130
+      },
+      {
+        "anio": 1950,
+        "hab": 101
+      },
+      {
+        "anio": 1960,
+        "hab": 96
+      },
+      {
+        "anio": 1970,
+        "hab": 7
+      }
     ],
     "nota": "Población de derecho del antiguo municipio (INE, censos históricos). Luezas desaparece como municipio entre los censos de 1970 y 1981 al integrarse en Soto en Cameros. Barras a la misma escala que en la ficha de Turruncún."
   },
@@ -148,5 +254,24 @@
     "escala": "Las cifras corresponden al antiguo municipio de Luezas y a los años indicados. No equivalen a la población actual del núcleo.",
     "revision": "05/12/2026 · Fotografías: B. Labarga Fernández, archivo propio. Vista de 2005: Luezas, Wikimedia Commons, CC BY-SA 4.0. Iglesia: Miguel Lacalle Labado, CC BY 4.0. Ermita: Juanma232, CC BY-SA 4.0."
   },
-  "navegacion": { "etiqueta": "Núcleo anterior", "nombre": "← Turruncún", "url": "/turruncun.html" }
+  "navegacion": {
+    "etiqueta": "Núcleo anterior",
+    "nombre": "← Turruncún",
+    "url": "/turruncun.html"
+  },
+  "enlacesFuentes": {
+    "reseña en IHE (2021)": "https://revistes.ub.edu/index.php/IHE/article/download/33889/33392/82693",
+    "Ayto. de Soto en Cameros": "https://aytosotoencameros.larioja.org/images/2022/pdf/historia.pdf",
+    "INE, censos históricos": "https://www.ine.es/intercensal/",
+    "Celorrio Lázaro (2024)": "https://luezas.es/historia/",
+    "Hispania Nostra, Lista Roja": "https://listaroja.hispanianostra.org/ficha/iglesia-de-la-asuncion/",
+    "micromecenazgo": "https://micromecenazgo.hispanianostra.org/restaura-patrimonio-y-vida-recuperando-la-iglesia-de-luezas-de-cameros/4969",
+    "Hispania Nostra": "https://listaroja.hispanianostra.org/ficha/iglesia-de-la-asuncion/",
+    "Nuevecuatrouno (2026)": "https://nuevecuatrouno.com/2026/05/10/luezas-recupera-iglesia-seis-decadas-despues-celebra-danzas-comida-popular/",
+    "luezas.es, «Asociación»": "https://luezas.es",
+    "luezas.es, «Proyecto»": "https://luezas.es",
+    "luezas.es": "https://luezas.es",
+    "«Amigos de los ríos»": "https://www.larioja.org/medio-ambiente/es/agua/amigos-rios/programa-voluntariado",
+    "Wikipedia": "https://es.wikipedia.org/wiki/Luezas"
+  }
 }

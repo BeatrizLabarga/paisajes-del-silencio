@@ -148,7 +148,7 @@ img { max-width: 100%; height: auto; display: block; }
 }
 
 /* Cabecera oscura (sobre el mapa) */
-.cabecera.oscuro { position: absolute; inset: 0 0 auto 0; background: transparent; }
+.cabecera.oscuro { position: absolute; inset: 0 0 auto 0; background: rgba(18,20,22,.92); }
 .cabecera.oscuro .contenedor { border-bottom-color: rgba(242,239,227,.45); }
 .cabecera.oscuro .marca, .cabecera.oscuro .nav-principal a, .cabecera.oscuro .boton-menu { color: var(--papel); }
 .cabecera.oscuro .nav-principal a:hover { color: var(--oxido-claro); }
@@ -525,8 +525,7 @@ img { max-width: 100%; height: auto; display: block; }
 .tabla-creditos img { width: 72px; height: 54px; object-fit: cover; }
 @media (max-width: 767.98px) { .tabla-creditos .ocultar-movil { display: none; } }
 
-/* Mapa claro: cabecera, nombres y marcadores huecos legibles sobre fondo claro */
-body:has(#mapa .leaflet-tile[src*="light_all"]) .cabecera.oscuro { background: rgba(18,20,22,.92); }
+/* Mapa claro: nombres y marcadores huecos legibles sobre fondo claro */
 body:has(#mapa .leaflet-tile[src*="light_all"]) .marcador-etiqueta { color: var(--tinta); text-shadow: 0 0 3px #fff, 0 0 2px #fff; }
 body:has(#mapa .leaflet-tile[src*="light_all"]) .marcador-etiqueta.por-documentar { color: var(--pizarra); }
 body:has(#mapa .leaflet-tile[src*="light_all"]) #mapa path.leaflet-interactive[stroke="#B8B3A3"] { stroke: var(--pizarra); }
@@ -536,3 +535,21 @@ body:has(#mapa .leaflet-tile[src*="light_all"]) #mapa path.leaflet-interactive[s
 .zoom-lejos .marcador-etiqueta.por-documentar { display: none; }
 /* Los controles del mapa empiezan debajo de la cabecera */
 #mapa .leaflet-top { top: 84px; }
+
+/* Tarjetas que se pueden pulsar enteras: el enlace principal cubre toda la tarjeta */
+.tarjeta-clicable { position: relative; cursor: pointer; transition: background-color .15s, border-color .15s, box-shadow .15s; }
+.tarjeta-clicable .enlace-principal::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.tarjeta-clicable a:not(.enlace-principal), .tarjeta-clicable button { position: relative; z-index: 2; }
+.tarjeta-clicable .enlace-principal:focus-visible { outline: none; }
+.tarjeta-clicable:has(.enlace-principal:focus-visible) { outline: 2px solid var(--oxido); outline-offset: 3px; }
+.popup-nucleo.tarjeta-clicable:hover { background: #1d2023; }
+.popup-nucleo.tarjeta-clicable:hover .enlace { text-decoration: underline; }
+.opcion-aportar.tarjeta-clicable:hover { background: #ddd6c4; box-shadow: inset 0 0 0 2px var(--oxido); }
+.llamada-aportar.tarjeta-clicable:hover { border-color: var(--oxido); background: rgba(194,59,33,.05); }
+.tarjeta-clicable:hover .boton.enlace-principal { background: var(--oxido); border-color: var(--oxido); color: var(--papel); }
+.nav-fichas .siguiente:hover strong { color: var(--oxido); }
+
+/* Fuentes enlazadas */
+a.enlace-fuente { color: inherit; text-decoration: underline; text-decoration-color: var(--oxido); text-underline-offset: 2px; }
+a.enlace-fuente:hover { color: var(--oxido); }
+.oscuro a.enlace-fuente:hover, .banda-oscura a.enlace-fuente:hover { color: var(--oxido-claro); }

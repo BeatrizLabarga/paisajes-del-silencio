@@ -56,18 +56,18 @@
 
   function popup(n) {
     if (n.estado === "ficha") {
-      return '<div class="popup-nucleo">' +
+      return '<div class="popup-nucleo tarjeta-clicable">' +
         '<img src="/' + esc(n.foto) + '" alt="" width="280" height="140">' +
         '<div class="cuerpo"><p class="meta">' + esc(n.municipio) + ' · ficha documental</p>' +
         '<h2>' + esc(n.nombre) + '</h2><p>' + esc(n.resumen) + '</p>' +
         '<p class="meta">' + n.lat.toFixed(4).replace(".", ",") + '° N · ' + Math.abs(n.lng).toFixed(4).replace(".", ",") + '° O</p>' +
-        '<a class="enlace" href="' + esc(n.url) + '">Abrir la ficha →</a></div></div>';
+        '<a class="enlace enlace-principal" href="' + esc(n.url) + '">Abrir la ficha →</a></div></div>';
     }
-    return '<div class="popup-nucleo"><div class="cuerpo">' +
+    return '<div class="popup-nucleo tarjeta-clicable"><div class="cuerpo">' +
       '<p class="meta">' + esc(n.municipio) + ' · por documentar</p>' +
       '<h2>' + esc(n.nombre) + '</h2><p>' + esc(n.resumen) + '</p>' +
       '<p class="meta">Posición aproximada · ' + esc(n.fuenteCoordenadas) + '</p>' +
-      '<a class="enlace" href="/aportar/pueblo-nuevo.html?nucleo=' + encodeURIComponent(n.nombre) + '">¿Lo conoces? Aportar →</a>' +
+      '<a class="enlace enlace-principal" href="/aportar/pueblo-nuevo.html?nucleo=' + encodeURIComponent(n.nombre) + '">¿Lo conoces? Aportar →</a>' +
       '</div></div>';
   }
 

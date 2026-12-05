@@ -27,6 +27,19 @@
   };
 
   // Etiqueta de estado de verificación
+  // Convierte en enlaces las fuentes que tienen página web. «mapa» es { "texto de la fuente": "url" }.
+  window.enlazarFuentes = function (texto, mapa) {
+    const seguro = esc(texto);
+    const claves = Object.keys(mapa || {}).sort(function (a, b) { return b.length - a.length; });
+    if (!claves.length) return seguro;
+    const patron = new RegExp(claves.map(function (k) { return esc(k).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }).join("|"), "g");
+    const porTexto = {};
+    claves.forEach(function (k) { porTexto[esc(k)] = mapa[k]; });
+    return seguro.replace(patron, function (m) {
+      return '<a class="enlace-fuente" href="' + esc(porTexto[m]) + '" target="_blank" rel="noopener">' + m + '<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>';
+    });
+  };
+
   window.etiquetaEstado = function (estado) {
     const textos = {
       "confirmado": "Dato confirmado",
