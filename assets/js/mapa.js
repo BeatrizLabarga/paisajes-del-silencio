@@ -82,8 +82,8 @@
 
     const mapa = L.map("mapa", { zoomControl: false, minZoom: 8, maxZoom: 17 });
     const atribucion = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>';
-    const oscuro = L.tileLayer("https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png?key=cb1_5lfg_1_1b297aa820a74086d730f869", { attribution: atribucion, maxZoom: 20 }).addTo(mapa);
-    const claro = L.tileLayer("https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png?key=cb1_5lfg_1_1b297aa820a74086d730f869", { attribution: atribucion, maxZoom: 20 });
+    const oscuro = L.tileLayer("https://basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png?key=cb1_5lfg_1_1b297aa820a74086d730f869", { attribution: atribucion, maxZoom: 20 }).addTo(mapa);
+    const claro = L.tileLayer("https://basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png?key=cb1_5lfg_1_1b297aa820a74086d730f869", { attribution: atribucion, maxZoom: 20 });
     const orto = L.tileLayer.wms("https://www.ign.es/wms-inspire/pnoa-ma", {
       layers: "OI.OrthoimageCoverage", format: "image/jpeg", transparent: false,
       attribution: 'Ortofoto PNOA &copy; <a href="https://www.ign.es">Instituto Geográfico Nacional</a>'
