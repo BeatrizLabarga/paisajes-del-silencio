@@ -1,0 +1,152 @@
+{
+  "id": "luezas",
+  "nombre": "Luezas",
+  "folio": "04",
+  "bajada": "Una aldea serrana del Camero Viejo que sus descendientes mantienen viva.",
+  "archivo": [
+    {
+      "imagen": "img/archivo/luezas-2005-vista",
+      "alt": "Vista de Luezas de Cameros en 2005: la iglesia y las casas de piedra en la ladera, con la sierra al fondo.",
+      "titulo": "Vista de Luezas de Cameros",
+      "autor": "Luezas",
+      "fecha": "2005",
+      "repositorio": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Vista_luezas.JPG",
+      "licencia": "CC BY-SA 4.0",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "imagen": "img/fotos/IMG_9782",
+      "alt": "Luezas en 2026: vista panorámica del núcleo.",
+      "titulo": "Luezas, vista panorámica",
+      "autor": "Beatriz Labarga Fernández",
+      "fecha": "2026",
+      "repositorio": "Archivo propio",
+      "cat": "IMG_9782",
+      "licencia": "CC BY 4.0",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "imagen": "img/fotos/IMG_9774",
+      "alt": "Espacio abierto entre viviendas de piedra en Luezas.",
+      "titulo": "Espacio abierto y viviendas",
+      "autor": "Beatriz Labarga Fernández",
+      "fecha": "2026",
+      "repositorio": "Archivo propio",
+      "cat": "IMG_9774",
+      "licencia": "CC BY 4.0",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "identificacion": [
+    "Antiguo municipio de Luezas · hoy aldea de Soto en Cameros (La Rioja)",
+    "Camero Viejo, en la divisoria de los valles del Leza y del Iregua, a unos 1.130 m de altitud",
+    "42,28844° N · 2,47437° O (OpenStreetMap; pendiente de contrastar en IDERioja)",
+    "Sin población permanente; algunas casas restauradas se habitan en verano"
+  ],
+  "historia": {
+    "parrafos": [
+      "La primera mención escrita de Luezas que se conserva es de 1045, en el reinado de Sancho Garcés III de Pamplona (Calvo Torre, 2019). En la Edad Media cambió varias veces de señor: en 1121 doña Mencía Ximénez la donó al monasterio de San Prudencio de Monte Laturce; en 1196 aparece bajo el abad de Albelda y en 1277 Alfonso X ordenó que volviera a San Prudencio. Más tarde formó parte del señorío de Cameros hasta la supresión de los señoríos en el siglo XIX.",
+      "Entre los siglos XVI y XVIII pasó de 25 a 48 vecinos. A mediados del XIX, el Diccionario de Madoz le atribuye 30 casas, ayuntamiento propio y una escuela con 18 alumnos. Vivía del cereal, del ganado lanar y de la lana hilada que vendía a los telares de Soto. Las crisis ganadera y textil empujaron a la emigración: entre 1956 y 1968 muchas familias se marcharon a Logroño y en la década de 1970 el pueblo quedó vacío.",
+      "En esos años Luezas dejó de ser municipio y pasó a depender de Soto en Cameros. Las fuentes no coinciden en el año (1971 o 1980), así que falta localizar el decreto en el BOE."
+    ],
+    "fuentes": "Calvo Torre (2019) · Ayto. de Soto en Cameros · Madoz (1845-1850) · INE, censos históricos"
+  },
+  "patrimonio": {
+    "bloques": [
+      {
+        "titulo": "Iglesia de Nuestra Señora de la Asunción",
+        "texto": "Sus orígenes se remontan al siglo XIII; la forma actual se levantó entre 1565 y 1590 y la torre se completó hacia 1610. Planta de cruz latina, bóvedas de crucería estrellada y portada al sur. Cerrada y expoliada a principios de los años setenta, entró en la Lista Roja de Hispania Nostra en 2010. Tras dos fases de obras reabrió el 16 de mayo de 2026."
+      },
+      {
+        "titulo": "Ermita de la Virgen de Royuela",
+        "texto": "En un encinar, a una hora de camino hacia Terroba. Romería el primer domingo de mayo y de octubre."
+      }
+    ],
+    "fuentes": "Celorrio Lázaro (2024) · Hispania Nostra"
+  },
+  "toponimo": {
+    "titulo": "Nombre y tradición oral",
+    "subtitulo": "Lo que dicen los documentos y lo que cuenta la memoria del lugar",
+    "columnas": [
+      {
+        "destacado": "1045",
+        "estiloDestacado": "cita",
+        "etiqueta": "El nombre en los documentos",
+        "texto": "El topónimo aparece ya en el documento más antiguo que se conserva del lugar, de 1045. Sin embargo, ninguna de las fuentes consultadas explica su origen. La obra de referencia para comprobarlo es la monografía Luezas y Trevijano (Calvo Torre, Instituto de Estudios Riojanos, 2019), que reúne la documentación medieval del pueblo.",
+        "estado": "por-verificar",
+        "fuentes": "Calvo Torre (2019), reseña en IHE (2021) · Origen del topónimo: pendiente de consulta"
+      },
+      {
+        "imagen": {
+          "imagen": "img/archivo/luezas-ermita-royuela-juanma232",
+          "alt": "Ermita de la Virgen de Royuela: edificio encalado con pórtico, en un prado rodeado de encinas.",
+          "pieTitulo": "Ermita de la Virgen de Royuela, en el monte de Luezas.",
+          "pieMeta": "Juanma232 · Wikimedia Commons · CC BY-SA 4.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Ermita_de_Royuela-Luezas-20086.jpg"
+        },
+        "etiqueta": "Una leyenda del lugar",
+        "texto": "La tradición oral recogida por el Gobierno de La Rioja cuenta que junto a la ermita de Royuela hubo un poblado que se quedó vacío de golpe: durante un banquete al que estaba invitado todo el pueblo, una salamandra cayó en la olla y envenenó la comida. Es un relato que se repite, con variantes, en otros despoblados riojanos.",
+        "estado": "relato",
+        "fuentes": "Gobierno de La Rioja, «Amigos de los ríos», tradición oral · Día del Camero Viejo (2019)"
+      }
+    ]
+  },
+  "cronologia": [
+    { "anio": "1045", "texto": "Primer documento conservado que menciona Luezas, en el reinado de Sancho Garcés III.", "fuente": "Calvo Torre (2019)", "estado": "confirmado" },
+    { "anio": "1121", "texto": "Doña Mencía Ximénez dona Luezas al monasterio de San Prudencio de Monte Laturce.", "fuente": "Ayto. de Soto en Cameros · Calvo Torre (2019)", "estado": "confirmado" },
+    { "anio": "1565–1610", "texto": "Se levanta la iglesia de la Asunción en su forma actual; la torre se completa hacia 1610.", "fuente": "Celorrio Lázaro (2024) · Hispania Nostra", "estado": "confirmado" },
+    { "anio": "1842", "texto": "Primer dato de la serie del INE: 220 habitantes. Madoz le atribuye 30 casas, ayuntamiento y escuela con 18 alumnos.", "fuente": "INE, censos históricos · Madoz (dato de escuela y casas por contrastar en el original)", "estado": "confirmado" },
+    { "anio": "1984", "texto": "El 20 de diciembre se constituye en Logroño la actual Asociación de Amigos de Luezas de Cameros.", "fuente": "luezas.es, «Asociación»", "estado": "confirmado" },
+    { "anio": "1992", "texto": "La asociación recupera las danzas tradicionales, que no se bailaban desde 1958.", "fuente": "Día del Camero Viejo (2019) · Wikipedia", "estado": "por-verificar" },
+    { "anio": "2010", "texto": "El 18 de enero la iglesia entra en la Lista Roja del Patrimonio de Hispania Nostra.", "fuente": "Hispania Nostra, Lista Roja", "estado": "confirmado" },
+    { "anio": "2026", "texto": "El 16 de mayo reabre la iglesia tras la segunda fase de obras; pasa a la Lista Verde.", "fuente": "Hispania Nostra · Nuevecuatrouno (2026)", "estado": "confirmado" }
+  ],
+  "fotos": [
+    { "cat": "IMG_9765", "titulo": "Muro de piedra y vegetación", "pie": "Luezas (Soto en Cameros, La Rioja). Pie ampliado pendiente de redactar." },
+    { "cat": "IMG_9791", "titulo": "Escalinata de piedra", "pie": "Luezas (Soto en Cameros, La Rioja). Pie ampliado pendiente de redactar." },
+    { "cat": "IMG_9780", "titulo": "Vivienda de piedra", "pie": "Luezas (Soto en Cameros, La Rioja). Pie ampliado pendiente de redactar." },
+    { "cat": "IMG_9769", "titulo": "Arquitectura de piedra", "pie": "Luezas. Pie ampliado pendiente de redactar." },
+    { "cat": "IMG_9770", "titulo": "Vivienda y muro tradicional", "pie": "Luezas. Pie ampliado pendiente de redactar." },
+    { "cat": "IMG_9772", "titulo": "Camino entre casas", "pie": "Luezas. Pie ampliado pendiente de redactar." },
+    { "cat": "IMG_9767", "titulo": "Camino del núcleo", "pie": "Luezas. Pie ampliado pendiente de redactar." },
+    { "cat": "IMG_9773", "titulo": "Patio y ruinas", "pie": "Luezas. Pie ampliado pendiente de redactar." },
+    { "cat": "IMG_9762", "titulo": "Caserío", "pie": "Luezas. Pie ampliado pendiente de redactar." },
+    { "cat": "IMG_9768", "titulo": "Muro de piedra", "pie": "Luezas. Pie ampliado pendiente de redactar." },
+    { "cat": "IMG_9764", "titulo": "Vista del núcleo", "pie": "Luezas. Pie ampliado pendiente de redactar." },
+    { "cat": "IMG_9759", "titulo": "Vista del núcleo", "pie": "Luezas. Pie ampliado pendiente de redactar." }
+  ],
+  "documento": {
+    "imagen": "img/archivo/luezas-iglesia-lacalle",
+    "alt": "Iglesia de Nuestra Señora de la Asunción de Luezas: torre de piedra y nave con cubierta roja nueva, junto a un muro bajo de mampostería.",
+    "etiqueta": "Patrimonio recuperado",
+    "encabezado": "De la Lista Roja a la reapertura",
+    "texto": "Expoliada y cerrada a principios de los años setenta, la iglesia perdió sus retablos, que pasaron a dependencias diocesanas, y en 2015 se tapió la puerta por seguridad. En 2019 se renovó la cubierta con fondos del Gobierno de La Rioja y del Ayuntamiento de Soto en Cameros. En 2025 la asociación completó la segunda fase con una campaña de micromecenazgo en Hispania Nostra que recaudó 11.021 €. La iglesia reabrió el 16 de mayo de 2026 con una jornada de puertas abiertas a la que acudieron cerca de 300 personas.",
+    "fuentes": "Fuentes: Hispania Nostra, Lista Roja y micromecenazgo · luezas.es, «Proyecto» · consulta 05-12-2026",
+    "pieTitulo": "Iglesia de Nuestra Señora de la Asunción de Luezas (La Rioja, España).",
+    "pieMeta": "Miguel Lacalle Labado · Wikimedia Commons · CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_de_Luezas_(La_Rioja,_Espa%C3%B1a).jpg",
+    "recortable": true
+  },
+  "territorio": {
+    "subtitulo": "Un pueblo de sierra en el Camero Viejo",
+    "texto": "Luezas se eleva hasta unos 1.130 m en las laderas de Peña Saida, en el centro geográfico de La Rioja. Durante siglos solo tuvo caminos de herradura hacia Nalda, Soto y Montalvo, y el correo llegaba tres días por semana. Hoy su antiguo término se dedica a pastos y a aprovechamiento forestal, dentro de la Reserva de la Biosfera de los valles del Leza, Jubera, Cidacos y Alhama. Los descendientes mantienen la romería a la ermita de Royuela, el primer domingo de mayo y de octubre, y las fiestas de agosto, con las danzas recuperadas en 1992."
+  },
+  "demografia": {
+    "serie": [
+      { "anio": 1877, "hab": 184 },
+      { "anio": 1910, "hab": 121 },
+      { "anio": 1930, "hab": 130 },
+      { "anio": 1950, "hab": 101 },
+      { "anio": 1960, "hab": 96 },
+      { "anio": 1970, "hab": 7 }
+    ],
+    "nota": "Población de derecho del antiguo municipio (INE, censos históricos). Luezas desaparece como municipio entre los censos de 1970 y 1981 al integrarse en Soto en Cameros. Barras a la misma escala que en la ficha de Turruncún."
+  },
+  "nota": {
+    "fuentes": "Calvo Torre (2019) · INE, censos históricos · Ayto. de Soto en Cameros · Celorrio Lázaro (2024), en luezas.es · Hispania Nostra · Wikipedia y prensa (datos divulgativos, señalados como por verificar).",
+    "escala": "Las cifras corresponden al antiguo municipio de Luezas y a los años indicados. No equivalen a la población actual del núcleo.",
+    "revision": "05/12/2026 · Fotografías: B. Labarga Fernández, archivo propio. Vista de 2005: Luezas, Wikimedia Commons, CC BY-SA 4.0. Iglesia: Miguel Lacalle Labado, CC BY 4.0. Ermita: Juanma232, CC BY-SA 4.0."
+  },
+  "navegacion": { "etiqueta": "Núcleo anterior", "nombre": "← Turruncún", "url": "/turruncun.html" }
+}

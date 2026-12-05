@@ -1,0 +1,152 @@
+{
+  "id": "turruncun",
+  "nombre": "Turruncún",
+  "folio": "03",
+  "bajada": "Un núcleo marcado por las huellas materiales del abandono.",
+  "archivo": [
+    {
+      "imagen": "img/archivo/turruncun-2005-pigmentoazul",
+      "alt": "Ruinas de Turruncún en 2005: casas de piedra derruidas en la ladera y la torre de la iglesia, con la sierra al fondo.",
+      "titulo": "Turruncún, vista del núcleo",
+      "autor": "Pigmentoazul",
+      "fecha": "2005",
+      "repositorio": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:02-DSCN6204-2005.jpg",
+      "licencia": "CC BY-SA 4.0",
+      "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "imagen": "img/fotos/IMG20261107114434",
+      "alt": "Turruncún en 2026: vista general del caserío en ruinas.",
+      "titulo": "Turruncún, vista del núcleo",
+      "autor": "Beatriz Labarga Fernández",
+      "fecha": "07/11/2026",
+      "repositorio": "Archivo propio",
+      "cat": "IMG20261107114434",
+      "licencia": "CC BY 4.0",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "imagen": "img/fotos/IMG20261107115141",
+      "alt": "Paisaje de la sierra de Préjano visto desde las ruinas de Turruncún.",
+      "titulo": "Paisaje visto desde las ruinas",
+      "autor": "Beatriz Labarga Fernández",
+      "fecha": "07/11/2026",
+      "repositorio": "Archivo propio",
+      "cat": "IMG20261107115141",
+      "licencia": "CC BY 4.0",
+      "licenciaUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "identificacion": [
+    "Antiguo municipio de Turruncún · aldea de la tierra de Arnedo en la Edad Moderna",
+    "Integrado en Arnedo (La Rioja) por el Decreto 1423/1975, de 30 de mayo (BOE, 28-06-1975)",
+    "42,155400° N · 2,110260° O · Sierra de Préjano, a los pies de la peña Isasa",
+    "Sin población desde la década de 1970"
+  ],
+  "historia": {
+    "parrafos": [
+      "Turruncún fue una de las aldeas que formaban la tierra de Arnedo, integrada en el señorío de los Velasco desde finales del siglo XIV. En 1533 enviaba tres vecinos a la representación de las aldeas en el concejo de la villa, y a mediados del siglo XVI contaba con 35 vecinos (Goicolea Julián, 2007).",
+      "En época contemporánea fue municipio propio. La serie histórica del INE recoge una pérdida de población sostenida durante el siglo XX: de 324 habitantes de derecho en 1910 pasó a 218 en 1930 y a 38 en 1970. El pueblo nunca tuvo agua corriente ni electricidad. En 1975 el propio Ayuntamiento pidió unirse a Arnedo por la despoblación y la falta de medios para prestar los servicios mínimos (Decreto 1423/1975).",
+      "La documentación divulgativa relaciona la economía local con la minería del carbón y la agricultura. Es un dato que conviene contrastar con fuentes primarias: por sí solo no explica el abandono."
+    ],
+    "fuentes": "Goicolea Julián (2007) · INE, censos históricos · BOE, 28-06-1975 · PARES, autoridad de lugar"
+  },
+  "patrimonio": {
+    "bloques": [
+      {
+        "titulo": "Iglesia de Santa María",
+        "texto": "Las obras comenzaron en el siglo XV; el edificio fue ampliado en el XVI y reformado en el XVIII. Está construido en mampostería y sillería, con nave de dos tramos, cabecera cuadrada y capilla lateral. Hispania Nostra la incorporó a su Lista Roja el 4 de noviembre de 2024 por su estado de conservación."
+      }
+    ],
+    "fuentes": "Hispania Nostra, Lista Roja del Patrimonio"
+  },
+  "toponimo": {
+    "titulo": "Origen del nombre",
+    "subtitulo": "Dos explicaciones: una leyenda y una hipótesis lingüística",
+    "columnas": [
+      {
+        "destacado": "Turrún, turrún…\ncun.",
+        "estiloDestacado": "cita",
+        "etiqueta": "La leyenda · relato tradicional",
+        "texto": "Según el relato que se transmite en la zona, los primeros pobladores subieron a la peña Isasa y dejaron rodar una piedra para decidir el nombre del lugar: en los tramos en que rodaba sonaba «turrún» y en los que rebotaba, «cun». La escritora Marta Santos recoge esta historia en su novela La piel.",
+        "estado": "relato",
+        "fuentes": "Pueblos del Olvido (2020) · Noticias de Navarra (2024) · Santos, M., La piel"
+      },
+      {
+        "destacado": "iturri",
+        "destacadoNota": "(vasco) ‘fuente’ → Turruncún",
+        "estiloDestacado": "recuadro",
+        "etiqueta": "La hipótesis lingüística",
+        "texto": "Los estudios de toponimia proponen otra lectura: el nombre derivaría del vasco iturri, ‘fuente’. Las fuentes divulgativas atribuyen esta interpretación al investigador riojano José Bautista Merino Urrutia, autor de La lengua vasca en La Rioja y Burgos (1978). Falta localizar la cita exacta en su obra antes de darla por confirmada.",
+        "estado": "por-verificar",
+        "fuentes": "Pueblos del Olvido (2020) · Noticias de Navarra (2024) · Merino Urrutia (1978), pendiente de consulta"
+      }
+    ]
+  },
+  "cronologia": [
+    { "anio": "1509", "texto": "Turruncún figura entre las aldeas de la tierra de Arnedo, villa de señorío de los Velasco.", "fuente": "Goicolea Julián (2007)", "estado": "confirmado" },
+    { "anio": "1533", "texto": "Tres vecinos de Turruncún forman parte de la representación de las aldeas en el concejo de Arnedo.", "fuente": "Goicolea Julián (2007)", "estado": "confirmado" },
+    { "anio": "S. XVI", "texto": "A mediados de siglo, el libro de visita del licenciado Martín Gil le atribuye 35 vecinos.", "fuente": "Goicolea Julián (2007)", "estado": "confirmado" },
+    { "anio": "1877–1910", "texto": "El municipio supera los 300 habitantes de derecho (337 en 1877; 324 en 1910).", "fuente": "INE, censos históricos", "estado": "confirmado" },
+    { "anio": "1929", "texto": "El 18 de febrero un terremoto con epicentro en la zona daña edificios del pueblo y la iglesia.", "fuente": "Prensa local · catálogo sísmico del IGN, por consultar", "estado": "por-verificar" },
+    { "anio": "1965", "texto": "Se inauguran las escuelas, último edificio levantado en el pueblo; funcionan pocos años.", "fuente": "Wikipedia · Pueblos del Olvido", "estado": "por-verificar" },
+    { "anio": "1970", "texto": "Último censo como municipio: 38 habitantes de derecho.", "fuente": "INE, censos históricos", "estado": "confirmado" },
+    { "anio": "1975", "texto": "El Decreto 1423/1975, de 30 de mayo, aprueba su incorporación voluntaria a Arnedo.", "fuente": "BOE, 28-06-1975 · PARES (da 28-08-1975, por aclarar)", "estado": "confirmado" }
+  ],
+  "fotos": [
+    { "cat": "IMG_9685", "titulo": "Fotografía vertical del núcleo", "pie": "Turruncún (antiguo municipio, hoy Arnedo · La Rioja). Pie ampliado pendiente de redactar." },
+    { "cat": "IMG_9731", "titulo": "Vano abierto hacia la vegetación exterior", "pie": "Turruncún (antiguo municipio, hoy Arnedo · La Rioja). Pie ampliado pendiente de redactar." },
+    { "cat": "IMG_9747", "titulo": "Fotografía vertical del núcleo", "pie": "Turruncún (antiguo municipio, hoy Arnedo · La Rioja). Pie ampliado pendiente de redactar." },
+    { "cat": "IMG_9713", "titulo": "Torre y frente de la iglesia", "pie": "Turruncún. Pie ampliado pendiente de redactar." },
+    { "cat": "IMG_9751", "titulo": "Camino hacia la torre", "pie": "Turruncún. Pie ampliado pendiente de redactar." },
+    { "cat": "IMG20261107115224", "titulo": "Bóveda", "pie": "Turruncún. Pie ampliado pendiente de redactar." },
+    { "cat": "IMG20261107115115", "titulo": "Interior", "pie": "Turruncún. Pie ampliado pendiente de redactar." },
+    { "cat": "IMG20261107115344", "titulo": "Interior con vegetación", "pie": "Turruncún. Pie ampliado pendiente de redactar." },
+    { "cat": "IMG_9726", "titulo": "Estructura interior", "pie": "Turruncún. Pie ampliado pendiente de redactar." },
+    { "cat": "IMG20261107115350", "titulo": "Detalle de muro y hueco", "pie": "Turruncún. Pie ampliado pendiente de redactar." },
+    { "cat": "IMG_9753", "titulo": "Muro cubierto de vegetación", "pie": "Turruncún. Pie ampliado pendiente de redactar." },
+    { "cat": "IMG20261107114441", "titulo": "Caserío en ruinas", "pie": "Turruncún. Pie ampliado pendiente de redactar." },
+    { "cat": "IMG20261107114447", "titulo": "Caserío en ruinas", "pie": "Turruncún. Pie ampliado pendiente de redactar." }
+  ],
+  "documento": {
+    "imagen": "img/archivo/patac-1923-cortes-geologicos",
+    "alt": "Placa de vidrio con dos cortes geológicos dibujados a mano, rotulados «Préjano» y «Turruncun», con los estratos del Triásico, el terreno hullero y el Terciario.",
+    "etiqueta": "Documento de archivo",
+    "encabezado": "La geología del entorno",
+    "texto": "Placa de linterna de vidrio de Ignacio Patac (1923) con los cortes geológicos de Préjano y Turruncún. Permite situar el pueblo en un paisaje de estratos y vetas que la documentación divulgativa relaciona con la minería de la zona. Se reproduce completa, sin recortar, porque es un documento de archivo.",
+    "fuentes": "Fuente: RUO, Universidad de Oviedo · hdl.handle.net/10651/47995 · consulta 05-12-2026",
+    "pieTitulo": "Préjano [y] Turruncún: cortes geológicos.",
+    "pieMeta": "Ignacio Patac · 1923 · Fondo Ignacio Patac, Universidad de Oviedo (RUO) · Dominio público (PDM 1.0)",
+    "url": "http://hdl.handle.net/10651/47995"
+  },
+  "territorio": {
+    "subtitulo": "Un núcleo en la sierra",
+    "texto": "Turruncún se asienta en un alto de la sierra de Préjano, a la sombra de la peña Isasa. El pueblo nunca dispuso de agua corriente ni de electricidad. Bajo las casas quedan pequeñas bodegas excavadas en la roca y, subiendo por la pista forestal, el cementerio, con la tapia medio derruida y algunas lápidas. Los usos del monte, los cultivos y el trabajo en las minas se documentarán con testimonios orales identificados."
+  },
+  "demografia": {
+    "serie": [
+      { "anio": 1877, "hab": 337 },
+      { "anio": 1910, "hab": 324 },
+      { "anio": 1930, "hab": 218 },
+      { "anio": 1950, "hab": 137 },
+      { "anio": 1960, "hab": 119 },
+      { "anio": 1970, "hab": 38 }
+    ],
+    "nota": "Población de derecho del antiguo municipio (INE, censos históricos). Turruncún desaparece como municipio entre los censos de 1970 y 1981 al integrarse en Arnedo. Barras a la misma escala que en la ficha de Luezas."
+  },
+  "imagenTerritorio": {
+    "imagen": "img/archivo/turruncun-2015-garcia",
+    "alt": "Turruncún en 2015: el caserío en ruinas y la torre de la iglesia de ladrillo entre pinares y vegetación.",
+    "pieTitulo": "Turruncún en 2015: el caserío en ruinas y la torre de la iglesia entre los pinares de la sierra de Préjano.",
+    "pieMeta": "Miguel Ángel García · 2015 · Wikimedia Commons · CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Turrunc%C3%BAn._La_Rioja._(17871810285).jpg",
+    "licenciaUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "nota": {
+    "fuentes": "Goicolea Julián (2007) · INE, censos históricos · BOE (Decreto 1423/1975) · Hispania Nostra, Lista Roja · Pueblos del Olvido y prensa (datos divulgativos, señalados como por verificar).",
+    "escala": "Las cifras corresponden al antiguo municipio de Turruncún y a los años indicados. No equivalen a la población actual del núcleo.",
+    "revision": "05/12/2026 · Fotografías: B. Labarga Fernández, archivo propio. Vista de 2005: Pigmentoazul, Wikimedia Commons, CC BY-SA 4.0. Documento: I. Patac, 1923 (RUO)."
+  },
+  "navegacion": { "etiqueta": "Siguiente núcleo", "nombre": "Luezas →", "url": "/luezas.html" }
+}

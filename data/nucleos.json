@@ -1,0 +1,89 @@
+{
+  "_nota": "Núcleos que aparecen en el mapa. «ficha» = tiene ficha documental; «por-documentar» = localizado en el mapa, sin ficha. Coordenadas en grados decimales (WGS84).",
+  "nucleos": [
+    {
+      "id": "turruncun",
+      "nombre": "Turruncún",
+      "municipio": "Arnedo",
+      "estado": "ficha",
+      "url": "/turruncun.html",
+      "lat": 42.1554,
+      "lng": -2.11026,
+      "fuenteCoordenadas": "PARES, autoridad de lugar",
+      "resumen": "Antigua aldea de la tierra de Arnedo, en la sierra de Préjano. Sin población desde la década de 1970.",
+      "foto": "img/archivo/turruncun-2005-pigmentoazul-800.webp"
+    },
+    {
+      "id": "luezas",
+      "nombre": "Luezas",
+      "municipio": "Soto en Cameros",
+      "estado": "ficha",
+      "url": "/luezas.html",
+      "lat": 42.28844,
+      "lng": -2.47437,
+      "fuenteCoordenadas": "OpenStreetMap (vía Mapcarta); pendiente de contrastar en IDERioja",
+      "resumen": "Aldea serrana del Camero Viejo, sin población permanente. Sus descendientes recuperaron la iglesia en 2026.",
+      "foto": "img/archivo/luezas-2005-vista-800.webp"
+    },
+    {
+      "id": "treguajantes",
+      "nombre": "Treguajantes",
+      "municipio": "Soto en Cameros",
+      "estado": "por-documentar",
+      "lat": 42.254722,
+      "lng": -2.413056,
+      "fuenteCoordenadas": "Wikipedia (aprox.)",
+      "resumen": "Aldea deshabitada en una ladera sobre el barranco de San Blas, en el Camero Viejo."
+    },
+    {
+      "id": "montalbo",
+      "nombre": "Montalbo en Cameros",
+      "municipio": "San Román de Cameros",
+      "estado": "por-documentar",
+      "lat": 42.26154,
+      "lng": -2.48392,
+      "fuenteCoordenadas": "Wikipedia (aprox.)",
+      "resumen": "Despoblado en la orilla izquierda del río Leza; se integró en San Román de Cameros en 1970."
+    },
+    {
+      "id": "buzarra",
+      "nombre": "Buzarra",
+      "municipio": "Robres del Castillo",
+      "estado": "por-documentar",
+      "lat": 42.249444,
+      "lng": -2.3125,
+      "fuenteCoordenadas": "Wikipedia (aprox.)",
+      "resumen": "Localidad despoblada en el valle del río Jubera, abandonada a mediados del siglo XX."
+    },
+    {
+      "id": "dehesillas",
+      "nombre": "Dehesillas",
+      "municipio": "Robres del Castillo",
+      "estado": "por-documentar",
+      "lat": 42.26434,
+      "lng": -2.31045,
+      "fuenteCoordenadas": "Wikipedia (aprox.)",
+      "resumen": "Lugar deshabitado del valle del Jubera, a unos 975 m de altitud."
+    },
+    {
+      "id": "san-vicente-de-munilla",
+      "nombre": "San Vicente de Munilla",
+      "municipio": "Munilla",
+      "estado": "por-documentar",
+      "lat": 42.1975,
+      "lng": -2.297778,
+      "fuenteCoordenadas": "Wikipedia (aprox.)",
+      "resumen": "Despoblada en el padrón desde la década de 1950; algunas casas se han rehabilitado después."
+    },
+    {
+      "id": "valdevigas",
+      "nombre": "Valdevigas",
+      "municipio": "Enciso",
+      "estado": "por-documentar",
+      "lat": 42.171667,
+      "lng": -2.289722,
+      "fuenteCoordenadas": "Wikipedia (aprox.)",
+      "resumen": "Aldea despoblada del municipio de Enciso, a unos 850 m de altitud."
+    }
+  ]
+}
