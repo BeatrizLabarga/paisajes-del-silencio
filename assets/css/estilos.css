@@ -524,3 +524,15 @@ img { max-width: 100%; height: auto; display: block; }
 .tabla-creditos td { border-bottom: 1px solid rgba(18,20,22,.12); padding: 10px 10px 10px 0; vertical-align: top; }
 .tabla-creditos img { width: 72px; height: 54px; object-fit: cover; }
 @media (max-width: 767.98px) { .tabla-creditos .ocultar-movil { display: none; } }
+
+/* Mapa claro: cabecera, nombres y marcadores huecos legibles sobre fondo claro */
+body:has(#mapa .leaflet-tile[src*="light_all"]) .cabecera.oscuro { background: rgba(18,20,22,.92); }
+body:has(#mapa .leaflet-tile[src*="light_all"]) .marcador-etiqueta { color: var(--tinta); text-shadow: 0 0 3px #fff, 0 0 2px #fff; }
+body:has(#mapa .leaflet-tile[src*="light_all"]) .marcador-etiqueta.por-documentar { color: var(--pizarra); }
+body:has(#mapa .leaflet-tile[src*="light_all"]) #mapa path.leaflet-interactive[stroke="#B8B3A3"] { stroke: var(--pizarra); }
+/* El título del panel recibe el foco al terminar la intro: sin recuadro visible */
+[tabindex="-1"]:focus { outline: none; }
+/* Con poco zoom, los nombres de los núcleos por documentar se ocultan (clase que añade mapa.js) */
+.zoom-lejos .marcador-etiqueta.por-documentar { display: none; }
+/* Los controles del mapa empiezan debajo de la cabecera */
+#mapa .leaflet-top { top: 84px; }

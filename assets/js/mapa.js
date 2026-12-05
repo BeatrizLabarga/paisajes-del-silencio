@@ -82,8 +82,9 @@
 
     const mapa = L.map("mapa", { zoomControl: false, minZoom: 8, maxZoom: 17 });
     const atribucion = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>';
-    const oscuro = L.tileLayer("https://basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png?key=cb1_5lfg_1_1b297aa820a74086d730f869", { attribution: atribucion, maxZoom: 20 }).addTo(mapa);
-    const claro = L.tileLayer("https://basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png?key=cb1_5lfg_1_1b297aa820a74086d730f869", { attribution: atribucion, maxZoom: 20 });
+    const CLAVE_CARTO = "cb1_5lfg_1_1b297aa820a74086d730f869"; // clave pública de CARTO Basemaps (restringida al dominio de la web)
+    const oscuro = L.tileLayer("https://basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png?key=" + CLAVE_CARTO, { attribution: atribucion, maxZoom: 19 }).addTo(mapa);
+    const claro = L.tileLayer("https://basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png?key=" + CLAVE_CARTO, { attribution: atribucion, maxZoom: 19 });
     const orto = L.tileLayer.wms("https://www.ign.es/wms-inspire/pnoa-ma", {
       layers: "OI.OrthoimageCoverage", format: "image/jpeg", transparent: false,
       attribution: 'Ortofoto PNOA &copy; <a href="https://www.ign.es">Instituto Geográfico Nacional</a>'
@@ -103,7 +104,12 @@
         fillOpacity: conFicha ? 1 : 0
       }).addTo(mapa);
       m.bindTooltip(n.nombre, { permanent: true, direction: "right", offset: [10, 0], className: "marcador-etiqueta " + n.estado });
-      m.bindPopup(popup(n), { maxWidth: 280, minWidth: 280 });
+      m.bindPopup(popup(n), {
+        maxWidth: 280, minWidth: 280,
+        // El mapa se desplaza para que la tarjeta no quede bajo la cabecera, el panel lateral ni la barra inferior
+        autoPanPaddingTopLeft: L.point(window.innerWidth >= 992 ? 440 : 16, 100),
+        autoPanPaddingBottomRight: L.point(16, window.innerWidth >= 992 ? 110 : 90)
+      });
       capas[n.id] = m;
     });
 
@@ -117,6 +123,11 @@
       }
     }
     encuadrar();
+
+    // Con poco zoom, los nombres de los núcleos por documentar se solapan: se muestran a partir del nivel 11
+    function etiquetas() { mapa.getContainer().classList.toggle("zoom-lejos", mapa.getZoom() < 11); }
+    mapa.on("zoomend", etiquetas);
+    etiquetas();
 
     // Del listado al mapa
     document.querySelectorAll("[data-nucleo]").forEach(function (b) {
