@@ -50,7 +50,7 @@
     const lat = document.getElementById("latitud");
     const lng = document.getElementById("longitud");
     const mapa = L.map(mm, { scrollWheelZoom: false }).setView([42.27, -2.45], 9);
-    L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
+    L.tileLayer("https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png?key=cb1_5lfg_1_1b297aa820a74086d730f869", {
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
       subdomains: "abcd", maxZoom: 18
     }).addTo(mapa);
