@@ -713,3 +713,10 @@ html.con-insignia .visor .ficha-tecnica { padding-bottom: 88px; }           /* v
 /* Intro: Fraunces se ajusta sola al tamaño (eje de tamaño óptico). A 150 px quedaba
    muy fina; se fija el tamaño óptico de los titulares de 88 px («Aporta a la memoria»). */
 .intro h1 { font-variation-settings: "opsz" 88; }
+
+/* Tamaño óptico único para Fraunces (v2 final): todos los titulares y la marca con el
+   dibujo de los titulares de 88 px («Aporta a la memoria del territorio»), en vez del
+   ajuste automático según el tamaño. */
+.titular, h1, h2, h3, .marca, .tarjeta-nucleo strong, .destacado-cita, .destacado-recuadro strong,
+.hito .anio, .nav-fichas .siguiente strong, .formulario legend { font-variation-settings: "opsz" 88; }
+.bloque-patrimonio h3 { font-variation-settings: normal; }   /* este h3 va en DM Sans */
