@@ -88,7 +88,7 @@ INICIO = """  <div id="intro" class="intro" role="dialog" aria-label="Presentaci
     <div>
       <p class="etiqueta">Archivo territorial / La Rioja</p>
       <h1 class="titular" data-texto="Paisajes|del Silencio">Paisajes<br>del Silencio</h1>
-      <p class="subtitulo">Turruncún · Luezas · y otros lugares por documentar</p>
+      <p class="subtitulo">Un archivo abierto de los pueblos despoblados de La Rioja</p>
     </div>
     <div class="progreso" aria-hidden="true"></div>
     <button class="saltar" type="button">Saltar intro →</button>
