@@ -179,12 +179,11 @@
     document.getElementById("lista-nucleos").innerHTML = con.map(function (n, i) {
       // aria-label: sin él, el lector leería «01 · ArnedoTurruncún» de corrido.
       return '<li><a class="tarjeta-nucleo" href="' + esc(n.url) + '" aria-label="' + esc(n.nombre + ", ficha documental. " + n.municipio) + '">' +
-        '<img src="/' + esc(n.foto) + '" alt="" width="64" height="48" loading="lazy">' +
-        '<span><small>0' + (i + 1) + ' · ' + esc(n.municipio) + '</small><strong>' + esc(n.nombre) + '</strong></span></a></li>';
+        '<strong>' + esc(n.nombre) + '</strong><small>' + esc(n.municipio) + '  →</small></a></li>';
     }).join("");
     document.getElementById("lista-por-documentar").innerHTML = sin.map(function (n) {
-      return '<li><button type="button" data-nucleo="' + esc(n.id) + '"><span class="punto-hueco" aria-hidden="true"></span>' +
-        '<span>' + esc(n.nombre) + ' <span class="mun">· ' + esc(n.municipio) + '</span></span></button></li>';
+      return '<li><button type="button" data-nucleo="' + esc(n.id) + '">' +
+        esc(n.nombre) + ' <span class="mun">· ' + esc(n.municipio) + '</span></button></li>';
     }).join("");
   }
 })();

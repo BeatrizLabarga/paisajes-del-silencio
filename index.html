@@ -12,7 +12,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,700&family=IBM+Plex+Mono:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,300;9..144,700&family=IBM+Plex+Mono:wght@400;700&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
   <link rel="stylesheet" href="/assets/css/estilos.css">
@@ -23,7 +23,7 @@
   <div class="contenedor">
     <a class="marca" href="/">Paisajes del Silencio</a>
     <button class="boton-menu" type="button" aria-controls="nav-principal" aria-expanded="false">Menú</button>
-    <nav aria-label="Principal"><ul id="nav-principal" class="nav-principal"><li><a href="/" aria-current="page">Inicio</a></li><li><a href="/#mapa">Mapa</a></li><li><a href="/proyecto.html">El proyecto</a></li><li><a href="/fuentes.html">Fuentes y créditos</a></li><li><a class="boton-aportar" href="/aportar/">+ Aportar</a></li></ul></nav>
+    <nav aria-label="Principal"><ul id="nav-principal" class="nav-principal"><li><a href="/#mapa" aria-current="page">Mapa</a></li><li><a href="/proyecto.html">El proyecto</a></li><li><a href="/fuentes.html">Fuentes y créditos</a></li><li><a class="boton-aportar" href="/aportar/">+ Aportar</a></li></ul></nav>
   </div>
 </header>
   <div id="intro" class="intro" role="dialog" aria-label="Presentación">
@@ -42,25 +42,14 @@
     <section id="panel-nucleos" class="panel-nucleos plegado" aria-labelledby="titulo-panel">
       <button class="asa" type="button" aria-expanded="false" aria-controls="panel-nucleos"><span class="visually-hidden">Desplegar el listado</span></button>
       <p class="etiqueta">Archivo territorial / La Rioja / 2026</p>
-      <h1 id="titulo-panel" class="titular" tabindex="-1">Paisajes del Silencio</h1>
-      <p class="intro-panel">Un archivo documental para explorar núcleos rurales de La Rioja a través de sus paisajes, su memoria y las huellas materiales de su transformación. Pulsa un punto del mapa para abrir su ficha.</p>
-      <p class="etiqueta mt-3">Con ficha documental</p>
+      <h1 id="titulo-panel" class="titular" tabindex="-1">Núcleos despoblados</h1>
+      <p class="intro-panel">Un archivo documental de la historia, los paisajes y las huellas del abandono de los pueblos riojanos. Pulsa un punto del mapa o un nombre de la lista para abrir su ficha.</p>
+      <h2 class="encabezado-lista"><span class="punto-ficha" aria-hidden="true"></span>Con ficha documental</h2>
       <ul id="lista-nucleos" class="lista-nucleos"></ul>
-      <p class="etiqueta">Por documentar</p>
+      <h2 class="encabezado-lista"><span class="punto-hueco" aria-hidden="true"></span>Por documentar</h2>
       <ul id="lista-por-documentar" class="lista-por-documentar"></ul>
-      <p class="small mb-2">Las fichas nuevas se publican cuando la información está contrastada. ¿Conoces alguno de estos lugares?</p>
-      <a class="boton claro" href="/aportar/">Aportar información →</a>
-      <div class="leyenda" aria-hidden="true"><span><i class="con"></i>Con ficha documental</span><span><i class="sin"></i>Localizado · por documentar</span></div>
+      <p class="nota-panel">Las fichas nuevas se publican cuando la información está contrastada.</p>
     </section>
-
-    <nav class="barra-inferior" aria-label="Accesos rápidos">
-      <div class="grupo">
-        <a class="boton claro" href="/turruncun.html">01 Turruncún →</a>
-        <a class="boton claro" href="/luezas.html">02 Luezas →</a>
-        <a class="boton secundario" style="color:var(--papel);border-color:var(--polvo)" href="/proyecto.html">El proyecto</a>
-      </div>
-      <a class="boton" style="background:var(--oxido);border-color:var(--oxido)" href="/aportar/pueblo-nuevo.html">+ Aportar un pueblo</a>
-    </nav>
   </main>
   
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
