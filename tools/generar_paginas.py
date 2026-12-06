@@ -12,18 +12,18 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 
 FUENTES = ("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,700;1,9..40,400"
-           "&family=Fraunces:opsz,wght@9..144,700&family=IBM+Plex+Mono:wght@400;700&display=swap")
+           "&family=Fraunces:opsz,wght@9..144,300;9..144,700&family=IBM+Plex+Mono:wght@400;700&display=swap")
 BOOTSTRAP_CSS = "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
 BOOTSTRAP_JS = "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
 LEAFLET_CSS = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
 LEAFLET_JS = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
 
-NAV = [("/", "Inicio"), ("/#mapa", "Mapa"), ("/proyecto.html", "El proyecto"), ("/fuentes.html", "Fuentes y créditos")]
+NAV = [("/#mapa", "Mapa"), ("/proyecto.html", "El proyecto"), ("/fuentes.html", "Fuentes y créditos")]
 
 
 def cabecera(actual, oscuro=False):
     enlaces = "".join(
-        f'<li><a href="{u}"{" aria-current=\"page\"" if u == actual else ""}>{t}</a></li>' for u, t in NAV
+        f'<li><a href="{u}"{" aria-current=\"page\"" if u == actual or (u == "/#mapa" and actual == "/") else ""}>{t}</a></li>' for u, t in NAV
     )
     enlaces += f'<li><a class="boton-aportar" href="/aportar/"{" aria-current=\"page\"" if actual == "/aportar/" else ""}>+ Aportar</a></li>'
     return f"""<header class="cabecera{' oscuro' if oscuro else ''}">
@@ -100,25 +100,14 @@ INICIO = """  <div id="intro" class="intro" role="dialog" aria-label="Presentaci
     <section id="panel-nucleos" class="panel-nucleos plegado" aria-labelledby="titulo-panel">
       <button class="asa" type="button" aria-expanded="false" aria-controls="panel-nucleos"><span class="visually-hidden">Desplegar el listado</span></button>
       <p class="etiqueta">Archivo territorial / La Rioja / 2026</p>
-      <h1 id="titulo-panel" class="titular" tabindex="-1">Paisajes del Silencio</h1>
-      <p class="intro-panel">Un archivo documental para explorar núcleos rurales de La Rioja a través de sus paisajes, su memoria y las huellas materiales de su transformación. Pulsa un punto del mapa para abrir su ficha.</p>
-      <p class="etiqueta mt-3">Con ficha documental</p>
+      <h1 id="titulo-panel" class="titular" tabindex="-1">Núcleos despoblados</h1>
+      <p class="intro-panel">Un archivo documental de la historia, los paisajes y las huellas del abandono de los pueblos riojanos. Pulsa un punto del mapa o un nombre de la lista para abrir su ficha.</p>
+      <h2 class="encabezado-lista"><span class="punto-ficha" aria-hidden="true"></span>Con ficha documental</h2>
       <ul id="lista-nucleos" class="lista-nucleos"></ul>
-      <p class="etiqueta">Por documentar</p>
+      <h2 class="encabezado-lista"><span class="punto-hueco" aria-hidden="true"></span>Por documentar</h2>
       <ul id="lista-por-documentar" class="lista-por-documentar"></ul>
-      <p class="small mb-2">Las fichas nuevas se publican cuando la información está contrastada. ¿Conoces alguno de estos lugares?</p>
-      <a class="boton claro" href="/aportar/">Aportar información →</a>
-      <div class="leyenda" aria-hidden="true"><span><i class="con"></i>Con ficha documental</span><span><i class="sin"></i>Localizado · por documentar</span></div>
+      <p class="nota-panel">Las fichas nuevas se publican cuando la información está contrastada.</p>
     </section>
-
-    <nav class="barra-inferior" aria-label="Accesos rápidos">
-      <div class="grupo">
-        <a class="boton claro" href="/turruncun.html">01 Turruncún →</a>
-        <a class="boton claro" href="/luezas.html">02 Luezas →</a>
-        <a class="boton secundario" style="color:var(--papel);border-color:var(--polvo)" href="/proyecto.html">El proyecto</a>
-      </div>
-      <a class="boton" style="background:var(--oxido);border-color:var(--oxido)" href="/aportar/pueblo-nuevo.html">+ Aportar un pueblo</a>
-    </nav>
   </main>"""
 
 # ------------------------------------------------------------------ Ficha
