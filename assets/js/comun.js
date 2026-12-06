@@ -10,7 +10,7 @@
     function listo() { html.classList.add("fuentes-listas"); resolver(); }
     if (!document.fonts || !document.fonts.load) { listo(); return; }
     Promise.race([
-      document.fonts.load('700 1em "Fraunces"'),
+      Promise.all([document.fonts.load('700 1em "Fraunces"'), document.fonts.load('300 1em "Fraunces"')]),
       new Promise(function (r) { setTimeout(r, 1500); })
     ]).then(listo, listo);
   });
