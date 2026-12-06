@@ -673,12 +673,13 @@ main.confirmacion .bajada { font-size: clamp(1.05rem, 1.6vw, 1.25rem); line-heig
 html.con-insignia { --reserva-insignia: 210px; }
 html.con-insignia body:not(.pagina-mapa) { padding-bottom: 72px; }          /* el pie no queda debajo */
 html.con-insignia .intro .saltar { bottom: 96px; }                          /* «Saltar intro» */
-html.con-insignia .leaflet-bottom.leaflet-right { bottom: 64px; }           /* escala y atribución del mapa */
+html.con-insignia .leaflet-bottom.leaflet-right { bottom: 70px; }           /* escala y atribución del mapa, */
+html.con-insignia .leaflet-control-attribution { max-width: 197px; white-space: normal; text-align: right; } /* en la columna de la insignia */
 html.con-insignia .flecha { top: 38%; }                                     /* flechas del carrusel de archivo */
 html.con-insignia .visor .ficha-tecnica { padding-bottom: 88px; }           /* visor a pantalla completa */
 @media (min-width: 992px) {
   html.con-insignia .barra-inferior { right: calc(var(--margen) + var(--reserva-insignia)); }
 }
 @media (max-width: 991.98px) {
-  html.con-insignia .panel-nucleos { padding-bottom: 88px; }               /* hoja inferior en móvil */
+  html.con-insignia .panel-nucleos { bottom: 64px; }                      /* la hoja inferior del móvil, por encima */
 }
