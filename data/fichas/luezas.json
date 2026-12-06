@@ -6,8 +6,8 @@
   "archivo": [
     {
       "imagen": "img/archivo/luezas-2005-vista",
-      "alt": "Vista de Luezas de Cameros en 2005: la iglesia y las casas de piedra en la ladera, con la sierra al fondo.",
-      "titulo": "Vista de Luezas de Cameros",
+      "alt": "Vista general de Luezas en 2005, con el caserío de piedra agrupado en la ladera y la iglesia integrada en el conjunto.",
+      "titulo": "Luezas de Cameros, vista del núcleo en 2005",
       "autor": "Luezas",
       "fecha": "2005",
       "repositorio": "Wikimedia Commons",
@@ -17,8 +17,8 @@
     },
     {
       "imagen": "img/fotos/IMG_9782",
-      "alt": "Luezas en 2026: vista panorámica del núcleo.",
-      "titulo": "Luezas, vista panorámica",
+      "alt": "Vista elevada de Luezas en 2026, con tejados y viviendas del núcleo entre las laderas de la sierra.",
+      "titulo": "Luezas, panorámica del caserío",
       "autor": "Beatriz Labarga Fernández",
       "fecha": "2026",
       "repositorio": "Archivo propio",
@@ -28,8 +28,8 @@
     },
     {
       "imagen": "img/fotos/IMG_9774",
-      "alt": "Espacio abierto entre viviendas de piedra en Luezas.",
-      "titulo": "Espacio abierto y viviendas",
+      "alt": "Vista de una calle de Luezas junto a una vivienda de piedra y un espacio abierto delimitado por muros bajos.",
+      "titulo": "Calle y viviendas de piedra en Luezas",
       "autor": "Beatriz Labarga Fernández",
       "fecha": "2026",
       "repositorio": "Archivo propio",
@@ -80,7 +80,7 @@
       {
         "imagen": {
           "imagen": "img/archivo/luezas-ermita-royuela-juanma232",
-          "alt": "Ermita de la Virgen de Royuela: edificio encalado con pórtico, en un prado rodeado de encinas.",
+          "alt": "Ermita de la Virgen de Royuela, edificio encalado con pórtico abierto y cubierta a dos aguas, situado en un prado.",
           "pieTitulo": "Ermita de la Virgen de Royuela, en el monte de Luezas.",
           "pieMeta": "Juanma232 · Wikimedia Commons · CC BY-SA 4.0",
           "url": "https://commons.wikimedia.org/wiki/File:Ermita_de_Royuela-Luezas-20086.jpg"
@@ -145,68 +145,68 @@
   "fotos": [
     {
       "cat": "IMG_9765",
-      "titulo": "Muro de piedra y vegetación",
-      "pie": "Luezas (Soto en Cameros, La Rioja). Pie ampliado pendiente de redactar."
+      "titulo": "Muro de piedra junto a la vegetación",
+      "pie": "Muro de mampostería de piedra en primer plano, con vegetación y una construcción parcialmente visible detrás."
     },
     {
       "cat": "IMG_9791",
-      "titulo": "Escalinata de piedra",
-      "pie": "Luezas (Soto en Cameros, La Rioja). Pie ampliado pendiente de redactar."
+      "titulo": "Cubierta ligera entre la vegetación",
+      "pie": "Estructura con cubierta metálica parcialmente oculta por árboles y vegetación en el entorno de Luezas."
     },
     {
       "cat": "IMG_9780",
-      "titulo": "Vivienda de piedra",
-      "pie": "Luezas (Soto en Cameros, La Rioja). Pie ampliado pendiente de redactar."
+      "titulo": "Vivienda de piedra en la ladera",
+      "pie": "Vivienda de varias plantas construida en piedra, fotografiada desde la calle en Luezas."
     },
     {
       "cat": "IMG_9769",
-      "titulo": "Arquitectura de piedra",
-      "pie": "Luezas. Pie ampliado pendiente de redactar."
+      "titulo": "Muro de mampostería y fachada tradicional",
+      "pie": "Detalle de una fachada y un muro de piedra con pequeñas aberturas y vegetación en la parte superior."
     },
     {
       "cat": "IMG_9770",
-      "titulo": "Vivienda y muro tradicional",
-      "pie": "Luezas. Pie ampliado pendiente de redactar."
+      "titulo": "Vivienda y muro de piedra",
+      "pie": "Construcción alargada de piedra junto a un muro bajo de mampostería y un pequeño desnivel del terreno."
     },
     {
       "cat": "IMG_9772",
-      "titulo": "Camino entre casas",
-      "pie": "Luezas. Pie ampliado pendiente de redactar."
+      "titulo": "Calle entre muros de piedra",
+      "pie": "Calle estrecha de Luezas flanqueada por muros de piedra y fachadas de antiguas viviendas."
     },
     {
       "cat": "IMG_9767",
-      "titulo": "Camino del núcleo",
-      "pie": "Luezas. Pie ampliado pendiente de redactar."
+      "titulo": "Camino de acceso entre viviendas",
+      "pie": "Camino del núcleo junto a una vivienda y vegetación, con postes y cableado sobre la calle."
     },
     {
       "cat": "IMG_9773",
-      "titulo": "Patio y ruinas",
-      "pie": "Luezas. Pie ampliado pendiente de redactar."
+      "titulo": "Patio y restos de construcciones",
+      "pie": "Espacio abierto con vegetación y restos de construcciones de piedra, visto desde el interior de un antiguo patio."
     },
     {
       "cat": "IMG_9762",
-      "titulo": "Caserío",
-      "pie": "Luezas. Pie ampliado pendiente de redactar."
+      "titulo": "Vista de las casas desde la calle",
+      "pie": "Vista de varias viviendas de Luezas agrupadas alrededor de una calle y un espacio abierto."
     },
     {
       "cat": "IMG_9768",
-      "titulo": "Muro de piedra",
-      "pie": "Luezas. Pie ampliado pendiente de redactar."
+      "titulo": "Restos de un muro en la ladera",
+      "pie": "Muro bajo de piedra que atraviesa una ladera cubierta de hierba y vegetación."
     },
     {
       "cat": "IMG_9764",
-      "titulo": "Vista del núcleo",
-      "pie": "Luezas. Pie ampliado pendiente de redactar."
+      "titulo": "Vivienda de piedra con fachada rehabilitada",
+      "pie": "Casa de varias plantas en Luezas, con fachada de piedra en la planta baja y revestimiento blanco en la parte superior."
     },
     {
       "cat": "IMG_9759",
-      "titulo": "Vista del núcleo",
-      "pie": "Luezas. Pie ampliado pendiente de redactar."
+      "titulo": "Placa fijada a un muro de piedra",
+      "pie": "Detalle de una pequeña placa fijada a un muro de piedra en una calle de Luezas."
     }
   ],
   "documento": {
     "imagen": "img/archivo/luezas-iglesia-lacalle",
-    "alt": "Iglesia de Nuestra Señora de la Asunción de Luezas: torre de piedra y nave con cubierta roja nueva, junto a un muro bajo de mampostería.",
+    "alt": "Iglesia de Nuestra Señora de la Asunción de Luezas, con la torre de piedra y la nave cubierta tras su rehabilitación.",
     "etiqueta": "Patrimonio recuperado",
     "encabezado": "De la Lista Roja a la reapertura",
     "texto": "Expoliada y cerrada a principios de los años setenta, la iglesia perdió sus retablos, que pasaron a dependencias diocesanas, y en 2015 se tapió la puerta por seguridad. En 2019 se renovó la cubierta con fondos del Gobierno de La Rioja y del Ayuntamiento de Soto en Cameros. En 2025 la asociación completó la segunda fase con una campaña de micromecenazgo en Hispania Nostra que recaudó 11.021 €. La iglesia reabrió el 16 de mayo de 2026 con una jornada de puertas abiertas a la que acudieron cerca de 300 personas.",

@@ -6,8 +6,8 @@
   "archivo": [
     {
       "imagen": "img/archivo/turruncun-2005-pigmentoazul",
-      "alt": "Ruinas de Turruncún en 2005: casas de piedra derruidas en la ladera y la torre de la iglesia, con la sierra al fondo.",
-      "titulo": "Turruncún, vista del núcleo",
+      "alt": "Vista de las construcciones derruidas del antiguo núcleo de Turruncún, con la torre de la iglesia aún en pie y la sierra al fondo.",
+      "titulo": "Turruncún, ruinas del núcleo en la ladera",
       "autor": "Pigmentoazul",
       "fecha": "2005",
       "repositorio": "Wikimedia Commons",
@@ -17,8 +17,8 @@
     },
     {
       "imagen": "img/fotos/IMG20261107114434",
-      "alt": "Turruncún en 2026: vista general del caserío en ruinas.",
-      "titulo": "Turruncún, vista del núcleo",
+      "alt": "Vista del caserío abandonado y de la torre de la iglesia entre los restos de las viviendas, fotografiados desde la ladera.",
+      "titulo": "Turruncún, vista general de las ruinas",
       "autor": "Beatriz Labarga Fernández",
       "fecha": "07/11/2026",
       "repositorio": "Archivo propio",
@@ -28,8 +28,8 @@
     },
     {
       "imagen": "img/fotos/IMG20261107115141",
-      "alt": "Paisaje de la sierra de Préjano visto desde las ruinas de Turruncún.",
-      "titulo": "Paisaje visto desde las ruinas",
+      "alt": "Vista del paisaje montañoso y de la vegetación que rodean el antiguo núcleo de Turruncún.",
+      "titulo": "Paisaje de la sierra desde Turruncún",
       "autor": "Beatriz Labarga Fernández",
       "fecha": "07/11/2026",
       "repositorio": "Archivo propio",
@@ -137,78 +137,78 @@
   "fotos": [
     {
       "cat": "IMG_9685",
-      "titulo": "Fotografía vertical del núcleo",
-      "pie": "Turruncún (antiguo municipio, hoy Arnedo · La Rioja). Pie ampliado pendiente de redactar."
+      "titulo": "Arco de piedra entre las ruinas",
+      "pie": "Arco de piedra de una antigua construcción de Turruncún, con vegetación y restos de muros al fondo."
     },
     {
       "cat": "IMG_9731",
-      "titulo": "Vano abierto hacia la vegetación exterior",
-      "pie": "Turruncún (antiguo municipio, hoy Arnedo · La Rioja). Pie ampliado pendiente de redactar."
+      "titulo": "Vano abierto hacia el exterior",
+      "pie": "Hueco de una puerta o ventana en un muro interior en ruinas, con vegetación visible al otro lado."
     },
     {
       "cat": "IMG_9747",
-      "titulo": "Fotografía vertical del núcleo",
-      "pie": "Turruncún (antiguo municipio, hoy Arnedo · La Rioja). Pie ampliado pendiente de redactar."
+      "titulo": "La torre de la iglesia entre los restos",
+      "pie": "Torre de la iglesia de Turruncún vista desde abajo, junto a los restos de la nave y los muros de piedra."
     },
     {
       "cat": "IMG_9713",
       "titulo": "Torre y frente de la iglesia",
-      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+      "pie": "Vista de la torre de la iglesia de Turruncún y del arco que comunicaba con la nave, con los muros de piedra en ruinas en primer plano."
     },
     {
       "cat": "IMG_9751",
-      "titulo": "Camino hacia la torre",
-      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+      "titulo": "Camino de acceso a la antigua iglesia",
+      "pie": "Camino de tierra que atraviesa las ruinas de Turruncún y conduce hacia la torre de la iglesia."
     },
     {
       "cat": "IMG20261107115224",
-      "titulo": "Bóveda",
-      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+      "titulo": "Bóveda de la iglesia",
+      "pie": "Interior de la iglesia de Turruncún con una bóveda de crucería, muros deteriorados y pintadas."
     },
     {
       "cat": "IMG20261107115115",
-      "titulo": "Interior",
-      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+      "titulo": "Entrada a una estancia en ruinas",
+      "pie": "Antigua entrada interior con arco, restos de vigas de madera y paredes con pintadas."
     },
     {
       "cat": "IMG20261107115344",
-      "titulo": "Interior con vegetación",
-      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+      "titulo": "Interior invadido por la vegetación",
+      "pie": "Estancia en ruinas con vegetación creciendo entre los restos del techo y las paredes pintadas."
     },
     {
       "cat": "IMG_9726",
-      "titulo": "Estructura interior",
-      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+      "titulo": "Restos de una estructura interior",
+      "pie": "Vista hacia arriba de una estructura interior derruida, con vigas de madera y escombros."
     },
     {
       "cat": "IMG20261107115350",
-      "titulo": "Detalle de muro y hueco",
-      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+      "titulo": "Muro con un vano y restos de revestimiento",
+      "pie": "Muro interior deteriorado con un hueco rectangular y restos de pintura y revestimiento."
     },
     {
       "cat": "IMG_9753",
-      "titulo": "Muro cubierto de vegetación",
-      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+      "titulo": "Muro cubierto de hiedra",
+      "pie": "Restos de un muro de color rojizo parcialmente cubierto por hiedra y otra vegetación."
     },
     {
       "cat": "IMG20261107114441",
-      "titulo": "Caserío en ruinas",
-      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+      "titulo": "Ruinas de la iglesia y del caserío",
+      "pie": "Vista del antiguo núcleo de Turruncún desde la ladera, con la torre de la iglesia y los restos de varias construcciones."
     },
     {
       "cat": "IMG20261107114447",
-      "titulo": "Caserío en ruinas",
-      "pie": "Turruncún. Pie ampliado pendiente de redactar."
+      "titulo": "Turruncún entre la vegetación de la sierra",
+      "pie": "Vista panorámica de las ruinas de Turruncún en una ladera rodeada de vegetación y pinares."
     }
   ],
   "documento": {
     "imagen": "img/archivo/patac-1923-cortes-geologicos",
-    "alt": "Placa de vidrio con dos cortes geológicos dibujados a mano, rotulados «Préjano» y «Turruncun», con los estratos del Triásico, el terreno hullero y el Terciario.",
+    "alt": "Reproducción de un documento histórico en blanco y negro con dos cortes geológicos dibujados y rotulados «Préjano» y «Turruncún».",
     "etiqueta": "Documento de archivo",
     "encabezado": "La geología del entorno",
     "texto": "Placa de linterna de vidrio de Ignacio Patac (1923) con los cortes geológicos de Préjano y Turruncún. Permite situar el pueblo en un paisaje de estratos y vetas que la documentación divulgativa relaciona con la minería de la zona. Se reproduce completa, sin recortar, porque es un documento de archivo.",
     "fuentes": "Fuente: RUO, Universidad de Oviedo · hdl.handle.net/10651/47995 · consulta 05-12-2026",
-    "pieTitulo": "Préjano [y] Turruncún: cortes geológicos.",
+    "pieTitulo": "Préjano y Turruncún: cortes geológicos.",
     "pieMeta": "Ignacio Patac · 1923 · Fondo Ignacio Patac, Universidad de Oviedo (RUO) · Dominio público (PDM 1.0)",
     "url": "http://hdl.handle.net/10651/47995"
   },
@@ -247,7 +247,7 @@
   },
   "imagenTerritorio": {
     "imagen": "img/archivo/turruncun-2015-garcia",
-    "alt": "Turruncún en 2015: el caserío en ruinas y la torre de la iglesia de ladrillo entre pinares y vegetación.",
+    "alt": "Vista de Turruncún en 2015: ruinas de las viviendas y torre de la iglesia entre la vegetación de la sierra.",
     "pieTitulo": "Turruncún en 2015: el caserío en ruinas y la torre de la iglesia entre los pinares de la sierra de Préjano.",
     "pieMeta": "Miguel Ángel García · 2015 · Wikimedia Commons · CC BY 2.0",
     "url": "https://commons.wikimedia.org/wiki/File:Turrunc%C3%BAn._La_Rioja._(17871810285).jpg",
