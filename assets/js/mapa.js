@@ -27,12 +27,14 @@
         const h = intro.querySelector("h1");
         const lineas = h.dataset.texto.split("|");
         let i = 0;
+        // Accesibilidad: el lector de pantalla lee el título completo, no letra a letra.
+        h.setAttribute("aria-label", lineas.join(" "));
         h.innerHTML = lineas.map(function (l) {
           return l.split("").map(function (c) {
             const d = (0.3 + i++ * 0.07).toFixed(2);
-            return c === " " ? " " : '<span style="animation-delay:' + d + 's">' + esc(c) + "</span>";
+            return c === " " ? " " : '<span aria-hidden="true" style="animation-delay:' + d + 's">' + esc(c) + "</span>";
           }).join("");
-        }).join("<br>");
+        }).join('<br aria-hidden="true">');
         intro.classList.add("lista");
         setTimeout(cerrarIntro, 6500);
       });
@@ -149,7 +151,8 @@
     const con = nucleos.filter(function (n) { return n.estado === "ficha"; });
     const sin = nucleos.filter(function (n) { return n.estado !== "ficha"; });
     document.getElementById("lista-nucleos").innerHTML = con.map(function (n, i) {
-      return '<li><a class="tarjeta-nucleo" href="' + esc(n.url) + '">' +
+      // aria-label: sin él, el lector leería «01 · ArnedoTurruncún» de corrido.
+      return '<li><a class="tarjeta-nucleo" href="' + esc(n.url) + '" aria-label="' + esc(n.nombre + ", ficha documental. " + n.municipio) + '">' +
         '<img src="/' + esc(n.foto) + '" alt="" width="64" height="48" loading="lazy">' +
         '<span><small>0' + (i + 1) + ' · ' + esc(n.municipio) + '</small><strong>' + esc(n.nombre) + '</strong></span></a></li>';
     }).join("");

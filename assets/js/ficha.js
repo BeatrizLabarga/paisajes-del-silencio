@@ -67,9 +67,9 @@
       '<div class="col-lg-7 texto-lectura"><h2 id="s-historia" class="titular titular-m">01 / Historia y evolución</h2>' +
       d.historia.parrafos.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") +
       '<p class="fuentes">Fuentes: ' + F(d.historia.fuentes) + "</p></div>" +
-      '<div class="col-lg-4 offset-lg-1"><aside class="bloque-patrimonio" aria-labelledby="s-patrimonio"><p id="s-patrimonio" class="etiqueta">02 / Patrimonio</p>' +
+      '<div class="col-lg-4 offset-lg-1"><div class="bloque-patrimonio" role="region" aria-labelledby="s-patrimonio"><h2 id="s-patrimonio" class="etiqueta">02 / Patrimonio</h2>' +
       d.patrimonio.bloques.map(function (b) { return "<h3>" + esc(b.titulo) + "</h3><p>" + esc(b.texto) + "</p>"; }).join("") +
-      '<p class="fuentes">Fuente: ' + F(d.patrimonio.fuentes) + "</p></aside></div></div></div></section>");
+      '<p class="fuentes">Fuente: ' + F(d.patrimonio.fuentes) + "</p></div></div></div></div></section>");
 
     // Origen del nombre
     h.push('<section class="seccion" aria-labelledby="s-nombre"><div class="contenedor"><div class="filete"></div>' +
@@ -112,12 +112,14 @@
       d.fotos.map(function (f, i) {
         const num = String(i + 1).padStart(2, "0") + " / " + String(n).padStart(2, "0");
         // La foto (4:3) se recorta a 9:16 a toda la altura de la pantalla: su ancho real es ~133vh.
-        return '<button type="button" class="slide" data-i="' + i + '" aria-label="Ver a pantalla completa: ' + esc(f.titulo) + '">' +
+        // Lector de pantalla: nombre = título; descripción = texto alternativo (si lo hay) + pie.
+        return '<button type="button" class="slide" data-i="' + i + '" aria-label="' + esc(f.titulo) + '. Ver a pantalla completa" aria-describedby="foto-alt-' + i + ' foto-pie-' + i + '">' +
+          '<span class="visually-hidden" id="foto-alt-' + i + '">' + esc(f.alt || "") + "</span>" +
           img("img/fotos/" + f.cat, "", "134vh", ' loading="lazy" style="object-position:' + esc(f.foco || "50% 50%") + '"') +
           '<span class="contador">' + num + '</span><span class="info"><span class="etiqueta d-block">' + esc(d.nombre) + ' · 05 / Archivo fotográfico</span>' +
-          "<h3>" + esc(f.titulo) + "</h3><p>" + esc(f.pie) + '</p><span class="meta d-block">Cat. ' + esc(f.cat) + " · B. Labarga Fernández · 2026 · CC BY 4.0</span></span></button>";
+          "<h3>" + esc(f.titulo) + '</h3><p id="foto-pie-' + i + '">' + esc(f.pie) + '</p><span class="meta d-block">Cat. ' + esc(f.cat) + " · B. Labarga Fernández · 2026 · CC BY 4.0</span></span></button>";
       }).join("") + "</div>" +
-      '<div class="controles"><span class="contador-carrusel" aria-live="polite">01 / ' + String(n).padStart(2, "0") + '</span>' +
+      '<div class="controles"><span class="contador-carrusel" aria-live="off" aria-atomic="true">01 / ' + String(n).padStart(2, "0") + '</span>' +
       '<button type="button" class="ant" aria-label="Fotografía anterior">‹</button><button type="button" class="sig" aria-label="Fotografía siguiente">›</button></div>' +
       '<div class="progreso-banda" aria-hidden="true"><span></span></div>' +
       "</div></section>");
@@ -171,6 +173,7 @@
       '<dt>Fecha</dt><dd>2026</dd><dt>Licencia</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" style="color:var(--oxido-claro)">CC BY 4.0</a></dd>' +
       '<dt>Edición</dt><dd>Ajustes técnicos de exposición y color, sin alterar el contenido documental.</dd></dl></div></div></div></div></div>');
 
+    raiz.removeAttribute("aria-live");
     raiz.innerHTML = h.join("");
   }
 
@@ -253,8 +256,13 @@
     }
 
     // Lleva la página al punto en que la fotografía k queda centrada en la banda.
+    let silencio = null;
     function irA(k) {
       k = Math.max(0, Math.min(slides.length - 1, k));
+      // Se anuncia la posición solo cuando se navega con los botones o el teclado.
+      cont.setAttribute("aria-live", "polite");
+      clearTimeout(silencio);
+      silencio = setTimeout(function () { cont.setAttribute("aria-live", "off"); }, 1500);
       const sl = slides[k];
       if (!fijada()) {
         c.scrollTo({ left: sl.offsetLeft + sl.offsetWidth / 2 - c.clientWidth / 2, behavior: sinMovimiento.matches ? "auto" : "smooth" });
@@ -310,7 +318,7 @@
         const f = d.fotos[+sl.dataset.i];
         const im = document.getElementById("visor-img");
         im.src = "/" + src("img/fotos/" + f.cat, 1600);
-        im.alt = f.titulo + ". " + f.pie;
+        im.alt = f.alt || (f.titulo + ". " + f.pie);
         document.getElementById("visor-titulo").textContent = f.titulo;
         document.getElementById("visor-pie").textContent = f.pie;
         document.getElementById("visor-cat").textContent = f.cat;
