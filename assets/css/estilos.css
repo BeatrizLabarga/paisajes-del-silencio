@@ -312,6 +312,10 @@ html:not(.fuentes-listas) :is(.titular, h1, h2, h3) { visibility: hidden; animat
 }
 .marcador-etiqueta.por-documentar { color: var(--polvo); font-weight: 400; }
 .marcador-etiqueta::before { display: none; }
+/* El nombre es pulsable: relleno para agrandar la zona de clic y subrayado al pasar */
+.marcador-etiqueta.leaflet-interactive { padding: 8px 10px; cursor: pointer; }
+.marcador-etiqueta.activo { text-decoration: underline; text-underline-offset: 3px; }
+#mapa path.marcador-zona { cursor: pointer; }
 .leaflet-popup-content-wrapper { background: var(--tinta); color: var(--papel); border-radius: 0; box-shadow: 0 8px 30px rgba(0,0,0,.5); }
 .leaflet-popup-tip { background: var(--tinta); }
 .leaflet-popup-content { margin: 0; width: 280px !important; }
