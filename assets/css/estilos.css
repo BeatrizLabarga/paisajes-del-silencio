@@ -86,7 +86,7 @@ img { max-width: 100%; height: auto; display: block; }
 /* Carga de la tipografía: los titulares no se muestran hasta que llega Fraunces
    (comun.js añade .fuentes-listas a <html>), para evitar que aparezcan primero en
    Georgia y cambien de forma. Si JavaScript no se ejecuta, se muestran a los 2 s. */
-html:not(.fuentes-listas) :is(.titular, h1, h2, h3) { visibility: hidden; animation: mostrar-titular 0s 2s forwards; }
+html:not(.fuentes-listas) :is(.titular, h1, h2, h3, .marca) { visibility: hidden; animation: mostrar-titular 0s 2s forwards; }
 @keyframes mostrar-titular { to { visibility: visible; } }
 /* La intro espera a la tipografía para empezar (mapa.js añade .lista) */
 .intro:not(.lista) .subtitulo, .intro:not(.lista) .progreso::after { animation-play-state: paused; }
@@ -136,11 +136,10 @@ html:not(.fuentes-listas) :is(.titular, h1, h2, h3) { visibility: hidden; animat
   border-bottom: 1px solid var(--tinta);
 }
 .marca {
-  font-family: var(--f-texto); font-weight: 700; font-size: 1.125rem;
-  letter-spacing: 0; color: var(--oxido); text-decoration: none;
-  text-transform: uppercase;
+  font-family: var(--f-titular); font-weight: 300; font-size: 1.375rem; line-height: 1.2;
+  letter-spacing: 0; color: var(--tinta); text-decoration: none;
 }
-.marca:hover { color: var(--tinta); }
+.marca:hover { color: var(--oxido); }
 .nav-principal { display: flex; gap: 32px; list-style: none; margin: 0; padding: 0; }
 .nav-principal a {
   font-family: var(--f-mono); font-weight: 700; font-size: .875rem;
@@ -683,3 +682,29 @@ html.con-insignia .visor .ficha-tecnica { padding-bottom: 88px; }           /* v
 @media (max-width: 991.98px) {
   html.con-insignia .panel-nucleos { bottom: 64px; }                      /* la hoja inferior del móvil, por encima */
 }
+
+/* ==========================================================
+   Portada sin repeticiones (v2 final) · un solo panel
+   ========================================================== */
+@media (max-width: 575.98px) { .marca { font-size: 1.0625rem; } }
+.panel-nucleos { padding: 28px; }
+@media (min-width: 992px) { .panel-nucleos h1 { font-size: 2.25rem; line-height: 1.11; } }
+.panel-nucleos .intro-panel { color: rgba(242,239,227,.9); padding-bottom: 18px; border-bottom: 1px solid rgba(194,59,33,.6); margin-bottom: 18px; }
+.encabezado-lista {
+  display: flex; align-items: center; gap: 8px; margin: 0 0 12px;
+  font-family: var(--f-mono); font-weight: 400; font-size: .625rem; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--polvo); line-height: 1.4;
+}
+.lista-nucleos + .encabezado-lista { border-top: 1px solid rgba(194,59,33,.6); padding-top: 18px; }
+.punto-ficha { width: 14px; height: 14px; border-radius: 50%; background: var(--oxido); box-shadow: 0 0 0 3px rgba(194,59,33,.35); flex: none; }
+.encabezado-lista .punto-hueco { width: 12px; height: 12px; border: 2px dotted var(--papel); border-radius: 50%; flex: none; }
+.lista-nucleos { margin: 0 0 18px; }
+.lista-nucleos li + li { margin-top: 12px; }
+.tarjeta-nucleo { display: block; border: 0; padding: 0; }
+.tarjeta-nucleo strong { line-height: 1.2; }
+.tarjeta-nucleo small { display: block; margin-top: 2px; color: var(--oxido-claro); }
+.tarjeta-nucleo:hover strong, .tarjeta-nucleo:focus-visible strong { text-decoration: underline; text-decoration-color: var(--oxido-claro); text-underline-offset: 4px; }
+.lista-por-documentar { margin: 0 0 12px; }
+.lista-por-documentar button { padding: 4px 0; color: rgba(242,239,227,.85); display: block; }
+.lista-por-documentar span.mun { color: rgba(242,239,227,.85); }
+.panel-nucleos .nota-panel { font-size: .6875rem; line-height: 1.45; color: var(--polvo); margin: 0; }
