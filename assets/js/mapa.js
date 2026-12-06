@@ -29,12 +29,12 @@
         let i = 0;
         h.innerHTML = lineas.map(function (l) {
           return l.split("").map(function (c) {
-            const d = (0.15 + i++ * 0.045).toFixed(2);
+            const d = (0.3 + i++ * 0.07).toFixed(2);
             return c === " " ? " " : '<span style="animation-delay:' + d + 's">' + esc(c) + "</span>";
           }).join("");
         }).join("<br>");
         intro.classList.add("lista");
-        setTimeout(cerrarIntro, 3300);
+        setTimeout(cerrarIntro, 6500);
       });
       document.addEventListener("keydown", function (e) { if (e.key === "Escape") cerrarIntro(); });
     }

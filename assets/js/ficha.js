@@ -134,13 +134,13 @@
     const max = 340;
     h.push('<section class="seccion" aria-labelledby="s-territorio"><div class="contenedor"><div class="filete"></div>' +
       '<h2 id="s-territorio" class="titular titular-m">06 / Vida cotidiana y territorio</h2><div class="row g-5 mt-0">' +
-      '<div class="col-lg-6"><p class="etiqueta">' + esc(d.territorio.subtitulo) + "</p><p>" + esc(d.territorio.texto) + "</p></div>" +
-      '<div class="col-lg-6"><p class="etiqueta">Cronología demográfica · INE</p>' +
+      '<div class="col-lg-6"><p class="subtitulo-seccion mb-3">' + esc(d.territorio.subtitulo) + "</p><p>" + esc(d.territorio.texto) + "</p></div>" +
+      '<div class="col-lg-6"><p class="subtitulo-seccion mb-3">Cronología demográfica · INE</p>' +
       '<ul class="demografia" aria-label="Población de derecho por año">' + d.demografia.serie.map(function (s) {
         return '<li><span class="hab">' + s.hab + '</span><span class="barra-cont"><span class="barra" style="height:' + (s.hab / max * 100).toFixed(1) + '%"></span></span>' +
           '<span class="anio">' + s.anio + '</span><span class="visually-hidden">: ' + s.hab + " habitantes</span></li>";
       }).join("") + "</ul>" +
-      '<p class="fuentes" style="text-transform:none;font-family:var(--f-texto);font-size:.85rem">' + esc(d.demografia.nota) + "</p></div></div>");
+      '<p class="fuentes" style="text-transform:none;font-family:var(--f-texto);font-size:.875rem;line-height:1.5">' + esc(d.demografia.nota) + "</p></div></div>");
     if (d.imagenTerritorio) {
       const t = d.imagenTerritorio;
       h.push('<figure class="mt-5 mb-0">' + img(t.imagen, t.alt, "(min-width: 1440px) 1280px, 100vw", ' loading="lazy"') + pie(t.pieTitulo, t.pieMeta, t.url) + "</figure>");
