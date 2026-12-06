@@ -266,6 +266,20 @@
       window.scrollTo({ top: arriba + x, behavior: sinMovimiento.matches ? "auto" : "smooth" });
     }
 
+    // Precarga: las fotos llevan loading="lazy", pero dentro de la banda trasladada el
+    // navegador las pediría tarde y, con un scroll rápido, se verían en negro un momento.
+    // Cuando la sección está a menos de dos pantallas, se piden todas de una vez.
+    const imgsBanda = c.querySelectorAll(".slide img");
+    function precargar() { imgsBanda.forEach(function (im) { im.loading = "eager"; }); }
+    if ("IntersectionObserver" in window) {
+      const obs = new IntersectionObserver(function (entradas) {
+        if (entradas.some(function (e) { return e.isIntersecting; })) { precargar(); obs.disconnect(); }
+      }, { rootMargin: "200% 0px" });
+      obs.observe(banda);
+    } else {
+      precargar();
+    }
+
     window.addEventListener("scroll", function () {
       if (!pendiente) { pendiente = true; window.requestAnimationFrame(pintar); }
     }, { passive: true });
