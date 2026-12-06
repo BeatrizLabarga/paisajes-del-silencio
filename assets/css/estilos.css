@@ -664,3 +664,21 @@ main.confirmacion .etiqueta { font-size: .8125rem; }
 main.confirmacion .titular-l { font-size: clamp(2.5rem, 6vw, 4.5rem); }
 main.confirmacion .bajada { font-size: clamp(1.05rem, 1.6vw, 1.25rem); line-height: 1.5; }
 .confirmacion .check { font-family: var(--f-texto); font-weight: 700; font-size: 2.5rem; }
+
+/* ==========================================================
+   Insignia «Powered by Netlify» (cuentas gratuitas)
+   Botón fijo de unos 197 × 64 px abajo a la derecha. comun.js
+   añade html.con-insignia cuando aparece y aquí se aparta lo nuestro.
+   ========================================================== */
+html.con-insignia { --reserva-insignia: 210px; }
+html.con-insignia body:not(.pagina-mapa) { padding-bottom: 72px; }          /* el pie no queda debajo */
+html.con-insignia .intro .saltar { bottom: 96px; }                          /* «Saltar intro» */
+html.con-insignia .leaflet-bottom.leaflet-right { bottom: 64px; }           /* escala y atribución del mapa */
+html.con-insignia .flecha { top: 38%; }                                     /* flechas del carrusel de archivo */
+html.con-insignia .visor .ficha-tecnica { padding-bottom: 88px; }           /* visor a pantalla completa */
+@media (min-width: 992px) {
+  html.con-insignia .barra-inferior { right: calc(var(--margen) + var(--reserva-insignia)); }
+}
+@media (max-width: 991.98px) {
+  html.con-insignia .panel-nucleos { padding-bottom: 88px; }               /* hoja inferior en móvil */
+}
