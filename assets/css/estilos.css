@@ -604,3 +604,82 @@ body:has(#mapa .leaflet-tile[src*="light_all"]) #mapa path.leaflet-interactive[s
 a.enlace-fuente { color: inherit; text-decoration: underline; text-decoration-color: var(--oxido); text-underline-offset: 2px; }
 a.enlace-fuente:hover { color: var(--oxido); }
 .oscuro a.enlace-fuente:hover, .banda-oscura a.enlace-fuente:hover { color: var(--oxido-claro); }
+
+/* ==========================================================
+   Tipografía según el Figma «04 – Web v2» · inicio y aportar
+   (las fichas ya se ajustaron antes; aquí no se tocan)
+   ========================================================== */
+
+/* Comunes: botones (Mono Bold 13, tracking 6 %) y pie (Mono 12) */
+.boton { font-size: .8125rem; letter-spacing: .06em; }
+.pie { font-size: .75rem; }
+
+/* Inicio · panel del mapa */
+.panel-nucleos .etiqueta { font-weight: 400; font-size: .625rem; letter-spacing: .06em; }
+@media (min-width: 992px) { .panel-nucleos h1 { font-size: 2.875rem; line-height: 1; } }
+.panel-nucleos p { font-size: .875rem; line-height: 1.5; }
+.panel-nucleos p.small { font-size: .6875rem; line-height: 1.45; }
+.panel-nucleos .boton { font-size: .625rem; letter-spacing: .04em; }
+.tarjeta-nucleo strong { font-size: 1.5rem; }
+.tarjeta-nucleo small { font-weight: 700; font-size: .625rem; letter-spacing: .04em; }
+.lista-por-documentar button { font-size: .75rem; }
+.lista-por-documentar span.mun { font-family: var(--f-texto); font-size: inherit; text-transform: none; color: var(--polvo); }
+.barra-inferior .boton { font-size: .75rem; }
+.leaflet-bar a { font-family: var(--f-mono); font-weight: 700; font-size: 16px; }
+.marcador-etiqueta { font-size: 13px; letter-spacing: .04em; }
+.marcador-etiqueta.por-documentar { font-size: 11px; }
+
+/* Aportar · elegir tipo */
+main:has(.opcion-aportar) .titular-xl { font-size: clamp(3rem, 7vw, 5.5rem); line-height: .98; }
+main:has(.opcion-aportar) .bajada { font-size: clamp(1.05rem, 1.6vw, 1.25rem); line-height: 1.5; }
+main:has(.opcion-aportar, .formulario) .folio-editorial span:first-child,
+main.confirmacion .etiqueta { letter-spacing: .06em; }
+.opcion-aportar .etiqueta { font-weight: 400; font-size: .75rem; letter-spacing: .06em; }
+.opcion-aportar h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); line-height: 1.1; }
+.opcion-aportar .boton { font-size: .75rem; }
+main:has(.opcion-aportar) h2.etiqueta { font-size: .75rem; letter-spacing: .06em; }
+.pasos-verificacion li::before { font-weight: 400; font-size: .75rem; }
+.pasos-verificacion h3 { font-size: 1.5rem; }
+.pasos-verificacion p { font-size: .875rem; line-height: 1.5; }
+
+/* Aportar · formularios */
+main:has(.formulario) .cabecera-pagina .meta { font-family: var(--f-mono); font-weight: 700; font-size: .6875rem; letter-spacing: .04em; }
+main:has(.formulario) .folio-editorial span:first-child { font-size: .8125rem; }
+main:has(.formulario) .titular-l { font-size: clamp(2.25rem, 4.5vw, 3.25rem); line-height: 1.04; }
+main:has(.formulario) .bajada { font-size: 1rem; line-height: 1.5; }
+.indice-pasos li { font-weight: 700; letter-spacing: .04em; }
+.indice-pasos li span { letter-spacing: 0; }
+.formulario legend { font-size: 1.875rem; }
+.formulario legend span { font-weight: 400; font-size: .875rem; }
+.formulario label, .formulario .rotulo { font-size: .6875rem; letter-spacing: .06em; }
+.formulario .form-control, .formulario .form-select { font-size: .9375rem; }
+.formulario .form-text { font-size: .75rem; }
+.formulario > .d-flex .form-text { font-size: .8125rem; }
+.formulario .form-check-label { font-size: .875rem; line-height: 1.43; }
+.aviso-verificacion { font-size: .875rem; line-height: 1.5; }
+.aviso-verificacion strong { font-size: .6875rem; letter-spacing: .06em; }
+
+/* Aportar · confirmación */
+main.confirmacion .etiqueta { font-size: .8125rem; }
+main.confirmacion .titular-l { font-size: clamp(2.5rem, 6vw, 4.5rem); }
+main.confirmacion .bajada { font-size: clamp(1.05rem, 1.6vw, 1.25rem); line-height: 1.5; }
+.confirmacion .check { font-family: var(--f-texto); font-weight: 700; font-size: 2.5rem; }
+
+/* ==========================================================
+   Insignia «Powered by Netlify» (cuentas gratuitas)
+   Botón fijo de unos 197 × 64 px abajo a la derecha. comun.js
+   añade html.con-insignia cuando aparece y aquí se aparta lo nuestro.
+   ========================================================== */
+html.con-insignia { --reserva-insignia: 210px; }
+html.con-insignia body:not(.pagina-mapa) { padding-bottom: 72px; }          /* el pie no queda debajo */
+html.con-insignia .intro .saltar { bottom: 96px; }                          /* «Saltar intro» */
+html.con-insignia .leaflet-bottom.leaflet-right { bottom: 70px; }           /* escala y atribución del mapa, */
+html.con-insignia .leaflet-control-attribution { max-width: 197px; white-space: normal; text-align: right; } /* en la columna de la insignia */
+html.con-insignia .flecha { top: 38%; }                                     /* flechas del carrusel de archivo */
+html.con-insignia .visor .ficha-tecnica { padding-bottom: 88px; }           /* visor a pantalla completa */
+@media (min-width: 992px) {
+  html.con-insignia .barra-inferior { right: calc(var(--margen) + var(--reserva-insignia)); }
+}
+@media (max-width: 991.98px) {
+  html.con-insignia .panel-nucleos { bottom: 64px; }                      /* la hoja inferior del móvil, por encima */
+}

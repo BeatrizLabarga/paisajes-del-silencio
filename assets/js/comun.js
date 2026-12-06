@@ -15,6 +15,27 @@
     ]).then(listo, listo);
   });
 
+  // Insignia «Powered by Netlify»: en las cuentas gratuitas Netlify añade un
+  // botón fijo abajo a la derecha (iframe #nl-badge-frame) que tapaba controles
+  // de la web. No se oculta (es la atribución del alojamiento): cuando aparece,
+  // se marca <html class="con-insignia"> y el CSS aparta de esa esquina lo nuestro.
+  (function () {
+    const html = document.documentElement;
+    let estado = false;
+    function comprobar() {
+      const hay = !!document.getElementById("nl-badge-frame");
+      if (hay === estado) return;
+      estado = hay;
+      html.classList.toggle("con-insignia", hay);
+      window.dispatchEvent(new Event("resize"));   // la galería recalcula su recorrido
+    }
+    function vigilar() {
+      comprobar();
+      new MutationObserver(comprobar).observe(document.body, { childList: true });
+    }
+    if (document.body) vigilar(); else document.addEventListener("DOMContentLoaded", vigilar);
+  })();
+
   // Menú en móvil
   document.addEventListener("click", function (e) {
     const boton = e.target.closest(".boton-menu");
