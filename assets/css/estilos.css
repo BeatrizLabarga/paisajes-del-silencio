@@ -136,7 +136,7 @@ html:not(.fuentes-listas) :is(.titular, h1, h2, h3, .marca) { visibility: hidden
   border-bottom: 1px solid var(--tinta);
 }
 .marca {
-  font-family: var(--f-titular); font-weight: 300; font-size: 1.375rem; line-height: 1.2;
+  font-family: var(--f-titular); font-weight: 700; font-size: 1.375rem; line-height: 1.2;
   letter-spacing: 0; color: var(--tinta); text-decoration: none;
 }
 .marca:hover { color: var(--oxido); }
@@ -709,3 +709,7 @@ html.con-insignia .visor .ficha-tecnica { padding-bottom: 88px; }           /* v
 .lista-por-documentar span.mun { color: rgba(242,239,227,.85); }
 .panel-nucleos .nota-panel { font-size: .6875rem; line-height: 1.45; color: var(--polvo); margin: 0; }
 @media (min-width: 992px) { .panel-nucleos { max-height: calc(100vh - 150px); } }   /* sin barra inferior, el panel puede llegar más abajo */
+
+/* Intro: Fraunces se ajusta sola al tamaño (eje de tamaño óptico). A 150 px quedaba
+   muy fina; se fija el tamaño óptico de los titulares de 88 px («Aporta a la memoria»). */
+.intro h1 { font-variation-settings: "opsz" 88; }
