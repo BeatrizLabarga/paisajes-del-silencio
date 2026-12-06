@@ -2,6 +2,19 @@
 (function () {
   "use strict";
 
+  // Tipografía de titulares: mientras Fraunces no ha llegado, los titulares se
+  // ocultan (ver «Carga de la tipografía» en estilos.css) para que no aparezcan
+  // primero en Georgia y luego cambien. Si tarda más de 1,5 s, se muestran igual.
+  window.fuentesListas = new Promise(function (resolver) {
+    const html = document.documentElement;
+    function listo() { html.classList.add("fuentes-listas"); resolver(); }
+    if (!document.fonts || !document.fonts.load) { listo(); return; }
+    Promise.race([
+      document.fonts.load('700 1em "Fraunces"'),
+      new Promise(function (r) { setTimeout(r, 1500); })
+    ]).then(listo, listo);
+  });
+
   // Menú en móvil
   document.addEventListener("click", function (e) {
     const boton = e.target.closest(".boton-menu");

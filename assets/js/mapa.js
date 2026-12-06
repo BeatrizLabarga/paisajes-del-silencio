@@ -20,18 +20,22 @@
       intro.classList.add("oculta");
       intro.setAttribute("aria-hidden", "true");
     } else {
-      // Título letra a letra
-      const h = intro.querySelector("h1");
-      const lineas = h.dataset.texto.split("|");
-      let i = 0;
-      h.innerHTML = lineas.map(function (l) {
-        return l.split("").map(function (c) {
-          const d = (0.15 + i++ * 0.045).toFixed(2);
-          return c === " " ? " " : '<span style="animation-delay:' + d + 's">' + esc(c) + "</span>";
-        }).join("");
-      }).join("<br>");
-      setTimeout(cerrarIntro, 3300);
+      // Título letra a letra. La animación empieza cuando ya está cargada la
+      // tipografía de titulares, para que las letras no cambien de forma a mitad.
       intro.querySelector(".saltar").addEventListener("click", cerrarIntro);
+      (window.fuentesListas || Promise.resolve()).then(function () {
+        const h = intro.querySelector("h1");
+        const lineas = h.dataset.texto.split("|");
+        let i = 0;
+        h.innerHTML = lineas.map(function (l) {
+          return l.split("").map(function (c) {
+            const d = (0.15 + i++ * 0.045).toFixed(2);
+            return c === " " ? " " : '<span style="animation-delay:' + d + 's">' + esc(c) + "</span>";
+          }).join("");
+        }).join("<br>");
+        intro.classList.add("lista");
+        setTimeout(cerrarIntro, 3300);
+      });
       document.addEventListener("keydown", function (e) { if (e.key === "Escape") cerrarIntro(); });
     }
   }
