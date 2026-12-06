@@ -245,7 +245,9 @@
       c.style.transform = "";
       const ultimo = slides[slides.length - 1];
       const margen = parseFloat(getComputedStyle(c).paddingLeft) || 0;
-      recorrido = Math.max(0, ultimo.offsetLeft + ultimo.offsetWidth + margen - fija.clientWidth);
+      // Hueco a la derecha si está la insignia de Netlify (ver comun.js)
+      const reserva = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--reserva-insignia")) || 0;
+      recorrido = Math.max(0, ultimo.offsetLeft + ultimo.offsetWidth + margen + reserva - fija.clientWidth);
       if (recorrido < 1) {
         banda.classList.remove("fijada");
         banda.style.height = "";
