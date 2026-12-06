@@ -708,3 +708,4 @@ html.con-insignia .visor .ficha-tecnica { padding-bottom: 88px; }           /* v
 .lista-por-documentar button { padding: 4px 0; color: rgba(242,239,227,.85); display: block; }
 .lista-por-documentar span.mun { color: rgba(242,239,227,.85); }
 .panel-nucleos .nota-panel { font-size: .6875rem; line-height: 1.45; color: var(--polvo); margin: 0; }
+@media (min-width: 992px) { .panel-nucleos { max-height: calc(100vh - 150px); } }   /* sin barra inferior, el panel puede llegar más abajo */
