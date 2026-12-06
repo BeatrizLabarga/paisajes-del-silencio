@@ -109,13 +109,39 @@
         fillColor: "#C23B21",
         fillOpacity: conFicha ? 1 : 0
       }).addTo(mapa);
-      m.bindTooltip(n.nombre, { permanent: true, direction: "right", offset: [10, 0], className: "marcador-etiqueta " + n.estado });
+      // El nombre también se puede pulsar: abre la misma tarjeta que el punto
+      m.bindTooltip(n.nombre, { permanent: true, interactive: true, direction: "right", offset: [2, 0], className: "marcador-etiqueta " + n.estado });
       m.bindPopup(popup(n), {
         maxWidth: 280, minWidth: 280,
         // El mapa se desplaza para que la tarjeta no quede bajo la cabecera, el panel lateral ni la barra inferior
         autoPanPaddingTopLeft: L.point(window.innerWidth >= 992 ? 440 : 16, 100),
         autoPanPaddingBottomRight: L.point(16, window.innerWidth >= 992 ? 110 : 90)
       });
+      // Zona pulsable invisible y más grande que el punto (44 px de diámetro, tamaño mínimo recomendado para el dedo)
+      const zona = L.circleMarker([n.lat, n.lng], {
+        radius: 22, stroke: false, fill: true, fillColor: "#000", fillOpacity: 0, className: "marcador-zona"
+      }).addTo(mapa);
+      zona.on("click", function () { m.openPopup(); });
+      // Al pasar por el punto, la zona o el nombre, el punto crece y el nombre se subraya
+      function resaltar(si) {
+        m.setRadius((conFicha ? 9 : 7) + (si ? 3 : 0));
+        const t = m.getTooltip() && m.getTooltip().getElement();
+        if (t) t.classList.toggle("activo", si);
+      }
+      [m, zona].forEach(function (capa) {
+        capa.on("mouseover", function () { resaltar(true); });
+        capa.on("mouseout", function () { resaltar(false); });
+      });
+      function conectarNombre() {
+        const t = m.getTooltip() && m.getTooltip().getElement();
+        if (!t || t.dataset.conectado) return;
+        t.dataset.conectado = "1";
+        L.DomEvent.on(t, "click", function (e) { L.DomEvent.stop(e); m.openPopup(); });
+        t.addEventListener("mouseenter", function () { resaltar(true); });
+        t.addEventListener("mouseleave", function () { resaltar(false); });
+      }
+      conectarNombre();
+      m.on("tooltipopen", conectarNombre);
       capas[n.id] = m;
     });
 
