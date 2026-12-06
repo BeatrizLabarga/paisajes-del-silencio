@@ -11,6 +11,7 @@
   --papel: #F2EFE3;
   --tinta: #121416;
   --oxido: #C23B21;
+  --oxido-oscuro: #A8321C;  /* sobre fondo arena (contraste 5,1:1; el óxido normal da 4,0:1) */
   --oxido-claro: #E07A5F;   /* solo sobre fondos oscuros (contraste 6,3:1) */
   --oliva: #576149;
   --pizarra: #334D5C;
@@ -111,6 +112,8 @@ html:not(.fuentes-listas) :is(.titular, h1, h2, h3) { visibility: hidden; animat
   margin: 0 0 .5rem;
 }
 .oscuro .etiqueta, .fondo-tinta .etiqueta { color: var(--oxido-claro); }
+/* Contraste AA sobre fondo arena */
+:is(.bloque-identificacion, .nota-metodologica, .opcion-aportar, .destacado-recuadro, .aviso-verificacion) :is(.etiqueta, .meta, .estado.por-verificar) { color: var(--oxido-oscuro); }
 .fuentes {
   font-size: .6875rem;
   text-transform: uppercase;
@@ -384,7 +387,7 @@ html:not(.fuentes-listas) :is(.titular, h1, h2, h3) { visibility: hidden; animat
 .subtitulo-seccion { font-family: var(--f-mono); font-size: .875rem; color: var(--oxido); text-transform: uppercase; margin: 0 0 32px; }
 
 .bloque-patrimonio { background: var(--oliva); color: #FAF7EE; padding: 30px; height: 100%; }
-.bloque-patrimonio .etiqueta { color: #FAF7EE; font-family: var(--f-texto); font-size: .875rem; line-height: 1.5; }
+.bloque-patrimonio .etiqueta { margin: 0 0 .5rem; color: #FAF7EE; font-family: var(--f-texto); font-size: .875rem; line-height: 1.5; }
 .bloque-patrimonio h3 { color: #FAF7EE; font-family: var(--f-texto); font-size: .875rem; font-weight: 700; line-height: 1.5; text-transform: uppercase; margin: 20px 0 4px; letter-spacing: 0; }
 .bloque-patrimonio p { font-size: .875rem; line-height: 1.5; }
 .bloque-patrimonio .fuentes { color: #E9E4D6; font-family: var(--f-texto); font-size: .75rem; line-height: 1.5; text-transform: none; }
