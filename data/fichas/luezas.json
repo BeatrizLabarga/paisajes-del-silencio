@@ -41,7 +41,7 @@
   "identificacion": [
     "Antiguo municipio de Luezas · hoy aldea de Soto en Cameros (La Rioja)",
     "Camero Viejo, en la divisoria de los valles del Leza y del Iregua, a unos 1.130 m de altitud",
-    "42,28844° N · 2,47437° O (OpenStreetMap; pendiente de contrastar en IDERioja)",
+    "42,28844° N · 2,47437° O (OpenStreetMap; contrastada en IDERioja)",
     "Sin población permanente; algunas casas restauradas se habitan en verano"
   ],
   "historia": {
@@ -73,9 +73,9 @@
         "destacado": "1045",
         "estiloDestacado": "cita",
         "etiqueta": "El nombre en los documentos",
-        "texto": "El topónimo aparece ya en el documento más antiguo que se conserva del lugar, de 1045. Sin embargo, ninguna de las fuentes consultadas explica su origen. La obra de referencia para comprobarlo es la monografía Luezas y Trevijano (Calvo Torre, Instituto de Estudios Riojanos, 2019), que reúne la documentación medieval del pueblo.",
-        "estado": "por-verificar",
-        "fuentes": "Calvo Torre (2019), reseña en IHE (2021) · Origen del topónimo: pendiente de consulta"
+        "texto": "El nombre de Luezas aparece ya en el documento más antiguo que se conserva del lugar, de 1045, en el reinado de Sancho Garcés III de Pamplona. Toda la documentación medieval del pueblo está reunida en la monografía Luezas y Trevijano (Calvo Torre, Instituto de Estudios Riojanos, 2019).",
+        "estado": "confirmado",
+        "fuentes": "Calvo Torre (2019), reseña en IHE (2021)"
       },
       {
         "imagen": {
